@@ -302,6 +302,7 @@ footer { background: #111113; padding: 56px 48px 32px; }
 }
 /* On desktop, show as a smaller floating pill in the corner */
 @media (min-width: 1025px) {
+  .sticky-cta:not(.show) { visibility: hidden; }
   .sticky-cta {
     left: auto; right: 24px; bottom: 24px;
     width: auto; padding: 0; gap: 10px; background: transparent;
