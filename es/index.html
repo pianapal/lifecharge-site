@@ -29,7 +29,7 @@
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/shared.css?v=20261212c">
+<link rel="stylesheet" href="/shared.css?v=20261212d">
 
 <script type="application/ld+json">
 {
@@ -46,11 +46,11 @@
 
 <style>
 .lang-toggle { display:inline-flex; gap:6px; margin-left:14px; font-size:13px; font-weight:700; }
-.lang-toggle a { color:var(--charcoal); text-decoration:none; padding:4px 8px; border-radius:6px; }
-.lang-toggle a.active { background:var(--red); color:white; }
+.lang-toggle a, .lang-toggle [aria-current] { color:var(--charcoal); text-decoration:none; padding:4px 8px; border-radius:6px; }
+.lang-toggle [aria-current] { background:var(--red-text); color:white; }
 .wa-btn {
  display:inline-flex; align-items:center; gap:10px;
- background:#25D366; color:white !important;
+ background:#25D366; color:var(--deep) !important;
  padding:14px 24px; border-radius:999px;
  font-weight:800; text-decoration:none !important; font-size:16px;
  box-shadow:0 8px 22px rgba(37,211,102,0.32);
@@ -59,7 +59,7 @@
 .wa-btn:hover { background:#1FB855; transform:translateY(-1px); box-shadow:0 12px 28px rgba(37,211,102,0.42); }
 .wa-btn svg { width:22px; height:22px; flex-shrink:0; }
 .wa-btn-white {
- background:white; color:#25D366 !important; box-shadow:0 12px 28px rgba(0,0,0,0.18);
+ background:white; color:#146337 !important; box-shadow:0 12px 28px rgba(0,0,0,0.18);
 }
 .wa-btn-white:hover { background:var(--deep); color:white !important; }
 </style>
@@ -129,7 +129,7 @@
  <a href="/es/#servicios">Servicios</a>
  <a href="/es/#doctor">Dr. Palmer</a>
  <a href="/es/#preguntas">Preguntas</a>
- <span class="lang-toggle"><a class="active">ES</a><a href="/">EN</a></span>
+ <span class="lang-toggle"><span aria-current="page" lang="es">ES</span><a href="/">EN</a></span>
  <a class="nav-cta" href="https://wa.me/16152199912?text=Hola%2C%20me%20gustar%C3%ADa%20programar%20una%20consulta." target="_blank" rel="noopener" style="text-decoration:none;">Hablar por WhatsApp</a>
  </div>
  </div>
@@ -190,7 +190,7 @@
  <div class="eyebrow">Lo que tratamos</div>
  <h2 class="h2">Razones comunes por las que vienen nuestros pacientes.</h2>
  <div class="symptom-grid">
- <div class="symptom-card"><div class="sym-icon"></div><div class="sym-title">Accidentes de auto</div><div class="sym-body">Latigazo cervical, dolor de cuello, dolores de cabeza después de un choque. Documentación clara para su seguro o abogado. <a href="/es/accidente-auto/" style="color:var(--red);font-weight:700;">Más información</a></div></div>
+ <div class="symptom-card"><div class="sym-icon"></div><div class="sym-title">Accidentes de auto</div><div class="sym-body">Latigazo cervical, dolor de cuello, dolores de cabeza después de un choque. Documentación clara para su seguro o abogado. <a href="/es/accidente-auto/" style="color:var(--red-text);font-weight:700;">Atención después de un accidente de auto</a></div></div>
  <div class="symptom-card"><div class="sym-icon"></div><div class="sym-title">Dolor de cuello</div><div class="sym-body">Rigidez, tensión, dolor que baja al hombro o al brazo. Examen estructural y plan claro.</div></div>
  <div class="symptom-card"><div class="sym-icon"></div><div class="sym-title">Dolor de espalda baja</div><div class="sym-body">Dolor lumbar, ciática, dolor al levantarse o estar sentado mucho tiempo.</div></div>
  <div class="symptom-card"><div class="sym-icon"></div><div class="sym-title">Dolores de cabeza y migrañas</div><div class="sym-body">Muchos dolores de cabeza vienen del cuello, no de la cabeza. Identificamos la causa.</div></div>

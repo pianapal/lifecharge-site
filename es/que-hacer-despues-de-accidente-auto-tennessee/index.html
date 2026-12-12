@@ -33,7 +33,7 @@
 <link rel="icon" type="image/x-icon" href="../../favicon.ico">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="manifest" href="../../site.webmanifest">
-<link rel="stylesheet" href="../../shared.css?v=20261212c">
+<link rel="stylesheet" href="../../shared.css?v=20261212d">
 
 <script type="application/ld+json">
 {
@@ -118,8 +118,8 @@
 
 <style>
 .lang-toggle { display:inline-flex; gap:6px; margin-left:14px; font-size:13px; font-weight:700; }
-.lang-toggle a { color:var(--charcoal); text-decoration:none; padding:4px 8px; border-radius:6px; }
-.lang-toggle a.active { background:var(--red); color:white; }
+.lang-toggle a, .lang-toggle [aria-current] { color:var(--charcoal); text-decoration:none; padding:4px 8px; border-radius:6px; }
+.lang-toggle [aria-current] { background:var(--red-text); color:white; }
 </style>
 </head>
 <body>
@@ -139,7 +139,7 @@
    <a href="/es/#servicios">Servicios</a>
    <a href="/es/#doctor">Dr. Palmer</a>
    <a href="/es/#preguntas">Preguntas</a>
-   <span class="lang-toggle"><a class="active">ES</a><a href="../../what-to-do-after-a-car-accident-in-tennessee/">EN</a></span>
+   <span class="lang-toggle"><span aria-current="page" lang="es">ES</span><a href="../../what-to-do-after-a-car-accident-in-tennessee/">EN</a></span>
    <a class="nav-cta" href="../../auto-accident-consultation/" style="text-decoration:none;">Consulta gratis por accidente</a>
   </div>
  </div>
