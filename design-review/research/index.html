@@ -647,6 +647,98 @@
           >
         </p>
       </section>
+      <section id="preview-speed">
+        <h2>How the proposed Life Charge pages loaded</h2>
+        <p>
+          All six published review pages scored 100 on the automated mobile
+          performance and accessibility checks. The three homepages had median
+          largest paints between 0.90 and 1.19 seconds. Find Your Visit had the
+          lightest opening at about 100 KiB.
+        </p>
+        <div
+          class="table-wrap"
+          role="region"
+          tabindex="0"
+          aria-label="Published preview Lighthouse tests"
+        >
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Page</th>
+                <th scope="col">Runs</th>
+                <th scope="col">Speed / 100</th>
+                <th scope="col">Access. / 100</th>
+                <th scope="col">LCP</th>
+                <th scope="col">CLS</th>
+                <th scope="col">KiB</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Clinic Classic · home</th>
+                <td>3</td>
+                <td>100</td>
+                <td>100</td>
+                <td>1.19 s</td>
+                <td>0.000</td>
+                <td>136</td>
+              </tr>
+              <tr>
+                <th scope="row">Clinic Classic · low back</th>
+                <td>1</td>
+                <td>100</td>
+                <td>100</td>
+                <td>1.21 s</td>
+                <td>0.000</td>
+                <td>147</td>
+              </tr>
+              <tr>
+                <th scope="row">Meet the Pianas · home</th>
+                <td>3</td>
+                <td>100</td>
+                <td>100</td>
+                <td>1.13 s</td>
+                <td>0.000</td>
+                <td>182</td>
+              </tr>
+              <tr>
+                <th scope="row">Meet the Pianas · low back</th>
+                <td>1</td>
+                <td>100</td>
+                <td>100</td>
+                <td>1.25 s</td>
+                <td>0.000</td>
+                <td>137</td>
+              </tr>
+              <tr>
+                <th scope="row">Find Your Visit · home</th>
+                <td>3</td>
+                <td>100</td>
+                <td>100</td>
+                <td>0.90 s</td>
+                <td>0.000</td>
+                <td>100</td>
+              </tr>
+              <tr>
+                <th scope="row">Find Your Visit · low back</th>
+                <td>1</td>
+                <td>100</td>
+                <td>100</td>
+                <td>0.97 s</td>
+                <td>0.000</td>
+                <td>108</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="source">
+          December 12 production-domain lab tests, using the same mobile
+          settings. Homepage rows are three-run medians. Each low-back page had
+          one run. The review pages are free of tracking scripts and booking
+          embeds. The integrated patient site will need its own speed and
+          accessibility checks.
+        </p>
+      </section>
       <section id="choice">
         <h2>Choosing a direction</h2>
         <div class="insight">
