@@ -25,7 +25,7 @@
 <link rel="icon" type="image/x-icon" href="../favicon.ico">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="manifest" href="../site.webmanifest">
-<link rel="stylesheet" href="../shared.css?v=20261004a">
+<link rel="stylesheet" href="../shared.css?v=20261212a">
 
 <style>
 /* Landing-page-only styles. Brand tokens come from shared.css. */
@@ -148,11 +148,11 @@
 .lcl-section--dark .eyebrow { color:var(--yellow); }
 
 .lcl-head {
-  display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%, 320px),1fr));
   gap:28px 56px; margin-bottom:36px; align-items:end;
 }
 .lcl-cards {
-  display:grid; grid-template-columns:repeat(auto-fit,minmax(330px,1fr));
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%, 330px),1fr));
   gap:18px;
 }
 .lcl-card {
@@ -314,6 +314,7 @@
 </script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
 <!-- TOP BAR -->
 <div class="lcl-topbar">
@@ -322,6 +323,7 @@
 </div>
 
 <nav class="breadcrumb" aria-label="Breadcrumb"><div class="breadcrumb-inner"><a href="/">Home</a><span class="breadcrumb-sep">›</span>Auto Accident Consultation</div></nav>
+<main id="main-content" tabindex="-1">
 <!-- HERO -->
 <section class="lcl-hero">
  <div class="lcl-hero-grid">
@@ -420,7 +422,7 @@
 
 <!-- DOCTOR -->
 <section class="lcl-section lcl-section--cream">
- <div class="inner" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px;align-items:center;">
+ <div class="inner" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%, 300px),1fr));gap:40px;align-items:center;">
   <img src="../assets/photos/dr-adjusting-instrument.webp" alt="Dr. Palmer Piana, DC" style="width:100%;border-radius:20px;box-shadow:0 12px 32px rgba(0,0,0,0.10);" width="1200" height="750" decoding="async">
   <div>
    <span style="display:inline-block;font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--red);margin-bottom:12px;">Meet Your Doctors</span>
@@ -473,10 +475,11 @@
 
 <!-- FOOTER -->
 <div class="footer-grad-line"></div>
+</main>
 <footer>
  <div class="footer-inner">
   <div class="footer-top">
-   <div><div class="footer-logo"><img src="../assets/logo-stacked.webp" alt="Life Charge Chiropractic" width="800" height="575" decoding="async"></div><div class="footer-tagline">1921 Nashville Pike, Suite 500<br>Gallatin, TN 37066<br><a href="tel:+16152199912" class="tracked-phone-link">(615) 219-9912</a></div></div>
+   <div><div class="footer-logo"><img src="../assets/logo-stacked.webp" alt="Life Charge Chiropractic" width="800" height="575" decoding="async" loading="lazy"></div><div class="footer-tagline">1921 Nashville Pike, Suite 500<br>Gallatin, TN 37066<br><a href="tel:+16152199912" class="tracked-phone-link">(615) 219-9912</a></div></div>
    <div><div class="f-col-title">Care</div><div class="f-links"><a href="../auto-accident/">Auto Accident</a><a href="../neck-pain/">Neck Pain</a><a href="../headaches-and-migraines/">Headaches</a><a href="../sports-injury/">Sports Injury</a></div></div>
    <div><div class="f-col-title">Practice</div><div class="f-links"><a href="../about/">Our Doctors</a><a href="../reviews/">Reviews</a><a href="../contact-us/">Contact</a></div></div>
   </div>

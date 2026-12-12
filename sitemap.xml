@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://lifechargechiropractic.com/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -27,12 +27,12 @@
   <!-- Service / condition pages -->
   <url><loc>https://lifechargechiropractic.com/chiropractic-adjustments/</loc><lastmod>2026-10-04</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://lifechargechiropractic.com/thermal-imaging/</loc><lastmod>2026-11-12</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://lifechargechiropractic.com/upper-cervical-chiropractic/</loc><lastmod>2026-10-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lifechargechiropractic.com/upper-cervical-chiropractic/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://lifechargechiropractic.com/corrective-exercises/</loc><lastmod>2026-10-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://lifechargechiropractic.com/chiropractic-outcomes-results-gallatin/</loc><lastmod>2026-10-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <url><loc>https://lifechargechiropractic.com/neck-pain/</loc><lastmod>2026-10-04</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://lifechargechiropractic.com/low-back-pain/</loc><lastmod>2026-10-04</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://lifechargechiropractic.com/low-back-pain/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://lifechargechiropractic.com/sciatica/</loc><lastmod>2026-10-04</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://lifechargechiropractic.com/headaches-and-migraines/</loc><lastmod>2026-10-04</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://lifechargechiropractic.com/auto-accident/</loc><lastmod>2026-10-04</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
@@ -111,4 +111,7 @@
   <url><loc>https://lifechargechiropractic.com/blog/when-chiropractic-care-alone-isnt-enough-spinal-decompression/</loc><lastmod>2026-08-29T00:03:03+00:00</lastmod></url>
   <url><loc>https://lifechargechiropractic.com/blog/dr-palmer-piana-2026-rising-chiropractor-of-the-year/</loc><lastmod>2026-09-07T21:50:35+00:00</lastmod></url>
   <url><loc>https://lifechargechiropractic.com/blog/first-chiropractic-visit-after-car-accident-gallatin/</loc><lastmod>2026-09-11T17:54:01+00:00</lastmod></url>
+  <url><loc>https://lifechargechiropractic.com/blog/heel-pain-fall-walks-plantar-fasciitis/</loc></url>
+  <url><loc>https://lifechargechiropractic.com/blog/hand-tingling-wrist-elbow-neck-fall-projects/</loc></url>
+  <url><loc>https://lifechargechiropractic.com/blog/jaw-pain-when-chewing-teeth-tmj-muscle-tension/</loc></url>
 </urlset>
