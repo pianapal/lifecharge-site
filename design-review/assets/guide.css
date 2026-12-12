@@ -1,0 +1,346 @@
+.guide {
+  --paper: #fcfcf7;
+  --ink: #263127;
+  --body: #414c40;
+  --muted: #4c584b;
+  --line: #cbd1c0;
+  --red: #912e26;
+}
+.guide .head-book {
+  background: #27342a;
+  border-radius: 22px;
+}
+.guide-hero {
+  background: #e5ebda;
+  border-bottom: 1px solid var(--line);
+}
+.guide-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.02fr;
+  align-items: center;
+  gap: clamp(2.5rem, 7vw, 7.2rem);
+  padding-block: clamp(2.8rem, 5.8vw, 5.4rem);
+}
+.guide-title h1 {
+  font-size: clamp(3rem, 5.2vw, 5rem);
+  font-weight: 680;
+  max-width: 12ch;
+}
+.guide-title .eyebrow {
+  color: #354536;
+  letter-spacing: 0.11em;
+}
+.guide-title .eyebrow::before {
+  content: "";
+  width: 0.64rem;
+  aspect-ratio: 1;
+  border-radius: 100%;
+  background: #a73226;
+  box-shadow: 0 0 0 4px #a7322615;
+}
+.guide-title .lead {
+  max-width: 35ch;
+}
+.guide-title .actions {
+  gap: 0.75rem 1.3rem;
+}
+.guide .primary {
+  border-radius: 30px;
+  background: #263729;
+}
+.guide .primary:hover {
+  background: #3e513e;
+}
+.guide .text-link {
+  color: #384b37;
+}
+.path-panel {
+  background: #fffdf7;
+  border: 1px solid #c4cdbb;
+  border-radius: 8px;
+  padding: 0.5rem clamp(1rem, 2.25vw, 2rem);
+  overflow: hidden;
+}
+.path-row {
+  display: grid;
+  grid-template-columns: 38px 1fr 23px;
+  gap: 0.85rem;
+  align-items: center;
+  padding: 1.05rem 0;
+  border-bottom: 1px solid #d5d8c9;
+  text-decoration: none;
+  min-height: 66px;
+}
+.path-row:last-child {
+  border: 0;
+}
+.path-row:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.path-row > span:nth-child(2) {
+  display: grid;
+  gap: 0.15rem;
+}
+.path-row strong {
+  font-size: clamp(1rem, 1.28vw, 1.19rem);
+  letter-spacing: -0.035em;
+  font-weight: 720;
+  line-height: 1.2;
+}
+.path-row .sub {
+  font-size: 0.77rem;
+  color: #55604f;
+  line-height: 1.4;
+}
+.path-row .arrow {
+  font-size: 1.28rem;
+  justify-self: end;
+  color: #435442;
+}
+.path-symbol {
+  display: block;
+  position: relative;
+  width: 32px;
+  height: 32px;
+  color: #527050;
+}
+.path-symbol::before,
+.path-symbol::after {
+  content: "";
+  position: absolute;
+}
+.path-symbol.low::before {
+  width: 21px;
+  height: 12px;
+  border-left: 2px solid;
+  border-bottom: 2px solid;
+  border-radius: 0 0 0 8px;
+  left: 3px;
+  top: 3px;
+  transform: rotate(-24deg);
+}
+.path-symbol.low::after {
+  width: 19px;
+  height: 9px;
+  border-top: 2px solid;
+  top: 19px;
+  left: 9px;
+  transform: rotate(-25deg);
+}
+.path-symbol.neck::before {
+  width: 21px;
+  height: 23px;
+  border: 2px solid;
+  border-left-color: transparent;
+  border-radius: 50%;
+  left: 3px;
+  top: 3px;
+  transform: rotate(-25deg);
+}
+.path-symbol.neck::after {
+  height: 11px;
+  border-left: 2px solid;
+  left: 9px;
+  top: 16px;
+  transform: rotate(27deg);
+}
+.path-symbol.accident::before {
+  left: 3px;
+  top: 13px;
+  width: 25px;
+  height: 10px;
+  border: 2px solid;
+  border-radius: 4px;
+}
+.path-symbol.accident::after {
+  left: 8px;
+  top: 8px;
+  width: 14px;
+  height: 7px;
+  border: 2px solid;
+  border-bottom: 0;
+  border-radius: 5px 6px 0 0;
+}
+.path-symbol.visit::before {
+  left: 5px;
+  top: 6px;
+  width: 21px;
+  height: 21px;
+  border: 2px solid;
+  border-radius: 4px;
+}
+.path-symbol.visit::after {
+  left: 8px;
+  top: 12px;
+  width: 15px;
+  height: 2px;
+  background: currentColor;
+  box-shadow: 0 4px currentColor;
+}
+.guide-strip {
+  border-bottom: 1px solid var(--line);
+}
+.guide-strip .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 0.9rem;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+.guide-strip p,
+.guide-strip a {
+  font-size: 0.88rem;
+}
+.guide-strip a {
+  font-weight: 690;
+  min-height: 32px;
+  display: inline-flex;
+  align-items: center;
+}
+.guide-service-list .section-label {
+  color: #4a6449;
+}
+.guide-office {
+  display: grid;
+  grid-template-columns: 1.08fr 0.9fr;
+  gap: clamp(2rem, 7vw, 8rem);
+  align-items: center;
+}
+.guide-office figure {
+  aspect-ratio: 1.72;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.guide-office p {
+  max-width: 43ch;
+}
+.guide-info {
+  background: #2b3d31;
+  color: #f3f6e9;
+}
+.guide-info h2 {
+  max-width: 15ch;
+}
+.guide-info p {
+  color: #e0e6d7;
+}
+.guide-info .btn {
+  background: #f9efc5;
+  color: #29392a;
+}
+.guide-info .text-link {
+  color: white;
+}
+.guide-info .wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(1.5rem, 6vw, 6rem);
+  align-items: center;
+}
+.guide-info .terms {
+  margin-top: 0.8rem;
+}
+.guide .footer {
+  background: #f5f7ed;
+}
+.guide-subhead {
+  background: #e5ebda;
+  border-bottom: 1px solid #c9d1bc;
+}
+.guide-subhead .guide-layout {
+  grid-template-columns: 1.12fr 0.8fr;
+}
+.guide-subhead h1 {
+  font-size: clamp(3rem, 5.3vw, 5.35rem);
+  max-width: 13ch;
+}
+.visit-facts {
+  padding: 1.35rem 1.7rem;
+  background: #f9faf2;
+  border-left: 4px solid #728366;
+}
+.visit-facts h2 {
+  font-size: 1.15rem;
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+  margin-bottom: 0.75rem;
+}
+.visit-facts dl {
+  display: grid;
+  gap: 0.8rem;
+}
+.visit-facts dl div {
+  display: grid;
+  grid-template-columns: 84px 1fr;
+  gap: 0.6rem;
+  border-top: 1px solid #d4d9c7;
+  padding-top: 0.75rem;
+}
+.visit-facts dt {
+  font-size: 0.77rem;
+  font-weight: 710;
+}
+.visit-facts dd {
+  font-size: 0.87rem;
+}
+.guide-questions .duo {
+  grid-template-columns: 0.8fr 1.2fr;
+}
+.guide-questions .faq summary {
+  font-size: 1.06rem;
+}
+.guide-service-photo figure {
+  aspect-ratio: 1.8;
+}
+@media (max-width: 760px) {
+  .guide-layout,
+  .guide-subhead .guide-layout {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding-block: 2rem;
+  }
+  .guide-title .intro-copy > * + *,
+  .guide-title > * + * {
+    margin-top: 0.95rem;
+  }
+  .guide-title h1,
+  .guide-subhead h1 {
+    max-width: 15ch;
+    font-size: clamp(2.7rem, 9.9vw, 4rem);
+  }
+  .path-panel {
+    padding: 0.2rem 1rem;
+  }
+  .path-row {
+    padding: 0.68rem 0;
+    min-height: 64px;
+    grid-template-columns: 31px 1fr 18px;
+    gap: 0.56rem;
+  }
+  .path-row .sub {
+    font-size: 0.73rem;
+  }
+  .guide-strip .wrap {
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+  .guide-office,
+  .guide-info .wrap,
+  .guide-questions .duo {
+    grid-template-columns: 1fr;
+  }
+  .guide-office figure {
+    aspect-ratio: 1.8;
+  }
+  .guide-subhead .guide-layout {
+    gap: 1.4rem;
+  }
+  .visit-facts {
+    padding: 1rem 1.1rem;
+  }
+  .guide-hero .intro-copy .actions {
+    margin-top: 1rem;
+  }
+}

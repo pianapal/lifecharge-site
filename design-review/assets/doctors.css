@@ -1,0 +1,274 @@
+.doctors {
+  --paper: #fcf9f3;
+  --ink: #2f2722;
+  --body: #493f37;
+  --line: #dfd5c7;
+  --red: #8a3327;
+}
+.doctors .site-head {
+  border-color: #e6dacb;
+}
+.doctors .head-book {
+  border-radius: 2px;
+  background: #482820;
+}
+.doctor-intro {
+  background: #38251f;
+  color: #fff9ec;
+  overflow: hidden;
+}
+.doctor-hero {
+  display: grid;
+  grid-template-columns: 0.98fr 1fr;
+  align-items: center;
+  gap: clamp(2.6rem, 6vw, 6.4rem);
+  padding-block: clamp(2.8rem, 5vw, 5.2rem);
+}
+.doctor-hero h1 {
+  font-weight: 650;
+  max-width: 13ch;
+}
+.doctor-hero h1 em {
+  display: block;
+  font-family: Lora, Georgia, serif;
+  font-style: italic;
+  line-height: 1.12;
+  font-weight: 430;
+  letter-spacing: -0.065em;
+  color: #ffdeb2;
+}
+.doctor-hero .eyebrow {
+  color: #f6cfa3;
+  letter-spacing: 0.13em;
+}
+.doctor-hero .lead {
+  color: #f4e8d8;
+}
+.doctors .actions .btn {
+  border-radius: 2px;
+}
+.doctor-intro .btn {
+  background: #ffda8c;
+  color: #35251c;
+}
+.doctor-intro .btn:hover {
+  background: #ffe4b8;
+}
+.doctor-intro .text-link {
+  color: #fbefdd;
+}
+.portraits {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(0.55rem, 1.35vw, 1.35rem);
+  align-items: start;
+  margin: 0;
+}
+.portrait {
+  margin: 0;
+  min-width: 0;
+}
+.portrait.second {
+  padding-top: clamp(1.7rem, 4.4vw, 4.5rem);
+}
+.portrait .image-frame {
+  aspect-ratio: 0.71;
+  background: #645047;
+}
+.portrait img {
+  object-fit: cover;
+  object-position: 52% 32%;
+}
+.portrait.second img {
+  object-position: 48% 36%;
+}
+.portrait figcaption {
+  display: block;
+  padding-top: 0.55rem;
+  font-size: 0.74rem;
+  font-weight: 590;
+  letter-spacing: 0.01em;
+  color: #ffedda;
+}
+.doc-linkstrip {
+  background: #f2e5d0;
+  color: #452d23;
+  border-bottom: 1px solid #dfd1ba;
+}
+.doc-linkstrip .wrap {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  min-height: 75px;
+  align-items: center;
+}
+.doc-linkstrip a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem;
+  padding: 0.45rem clamp(0.75rem, 2.5vw, 2.3rem);
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 690;
+  border-right: 1px solid #d3bba4;
+}
+.doc-linkstrip a:first-child {
+  padding-left: 0;
+}
+.doc-linkstrip a:last-child {
+  border: 0;
+  padding-right: 0;
+}
+.doc-linkstrip a:hover {
+  text-decoration: underline;
+}
+.doctors .section-label {
+  color: #873f2f;
+}
+.doctor-spread {
+  display: grid;
+  grid-template-columns: 0.88fr 1fr;
+  gap: clamp(2rem, 7vw, 8rem);
+  align-items: center;
+}
+.doctor-spread figure {
+  aspect-ratio: 1.36;
+}
+.doctor-spread .stack {
+  max-width: 520px;
+}
+.doctor-spread .stack h2,
+.doctor-question h2 {
+  max-width: 17ch;
+}
+.doctor-spread .stack .context-link {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  color: #803923;
+}
+.doctor-question {
+  background: #ecdfcd;
+}
+.doctor-question .numberless {
+  margin: 0;
+  border-top: 1px solid #c6b5a1;
+}
+.numberless div {
+  padding: 1.05rem 0;
+  border-bottom: 1px solid #c6b5a1;
+}
+.numberless dt {
+  font-size: 1.12rem;
+  font-weight: 710;
+  letter-spacing: -0.025em;
+}
+.numberless dd {
+  margin-top: 0.25rem;
+  font-size: 0.94rem;
+  color: #4f443a;
+}
+.doctor-last {
+  background: #fcf9f3;
+}
+.doctor-last .wrap {
+  max-width: 950px;
+  text-align: center;
+}
+.doctor-last .stack > * {
+  margin-inline: auto;
+}
+.doctor-last .actions {
+  justify-content: center;
+}
+.doctor-last h2 {
+  max-width: 17ch;
+}
+.doctor-last .primary {
+  background: #45291f;
+}
+.doctors .footer {
+  background: #fffdf8;
+}
+.doctor-service .doctor-hero {
+  grid-template-columns: 1.08fr 0.78fr;
+}
+.doctor-service .single-portrait .image-frame {
+  height: clamp(280px, 30vw, 389px);
+}
+.single-portrait img {
+  object-position: 50% 38%;
+}
+.single-portrait figcaption {
+  color: #e4cdbc;
+  font-size: 0.76rem;
+  margin-top: 0.6rem;
+}
+.doctor-service .doctor-hero h1 {
+  max-width: 15ch;
+}
+.doctor-service .doctor-hero h1 em {
+  display: inline;
+}
+.doctor-service .faq {
+  border-color: #c6b5a1;
+}
+@media (max-width: 760px) {
+  .doctor-hero,
+  .doctor-service .doctor-hero {
+    grid-template-columns: 1fr;
+    gap: 1.55rem;
+    padding-block: 2.15rem 1.6rem;
+  }
+  .doctor-hero .intro-copy > * + * {
+    margin-top: 1rem;
+  }
+  .doctor-hero h1 {
+    font-size: clamp(2.8rem, 9.2vw, 4.4rem);
+    max-width: 15ch;
+  }
+  .doctor-hero h1 em {
+    display: inline;
+  }
+  .portraits {
+    max-width: 480px;
+    gap: 0.75rem;
+  }
+  .portrait .image-frame {
+    aspect-ratio: 1.08;
+  }
+  .portrait.second {
+    padding-top: 1.25rem;
+  }
+  .portrait figcaption {
+    padding-top: 0.4rem;
+    font-size: 0.71rem;
+  }
+  .doc-linkstrip .wrap {
+    min-height: 0;
+    grid-template-columns: 1fr;
+  }
+  .doc-linkstrip a,
+  .doc-linkstrip a:first-child,
+  .doc-linkstrip a:last-child {
+    border-right: 0;
+    border-bottom: 1px solid #d3bba4;
+    padding: 0.66rem 0;
+  }
+  .doc-linkstrip a:last-child {
+    border: 0;
+  }
+  .doctor-spread {
+    grid-template-columns: 1fr;
+    gap: 1.65rem;
+  }
+  .doctor-spread figure {
+    aspect-ratio: 1.8;
+  }
+  .doctor-service .single-portrait .image-frame {
+    height: 200px;
+  }
+  .doctor-service .single-portrait img {
+    object-position: center 26%;
+  }
+}
