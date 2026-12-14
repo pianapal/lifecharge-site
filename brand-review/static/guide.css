@@ -1,0 +1,339 @@
+.guide .mast {
+  box-shadow: none;
+  border-bottom: 1px solid var(--line);
+}
+.guide .header-cta {
+  background: var(--grad);
+  color: var(--button-ink);
+}
+.guide-top {
+  padding-block: clamp(40px, 4.3vw, 68px) clamp(55px, 5.2vw, 86px);
+}
+.guide-top .rail {
+  display: grid;
+  grid-template-columns: 45% 1fr;
+  gap: 7.8%;
+  align-items: center;
+}
+.guide-top .message {
+  padding-block: 20px;
+}
+.guide-top .message h1 {
+  font-size: clamp(48px, 4.7vw, 71px);
+  line-height: 1.04;
+  letter-spacing: -0.04em;
+  font-weight: 705;
+}
+.guide-top .message h1 span {
+  color: var(--red);
+}
+.guide-top .message p {
+  margin-top: 18px;
+  max-width: 530px;
+}
+.guide-top .message .actions {
+  margin-top: 24px;
+}
+.guide-top .label {
+  color: var(--red-text);
+  margin-bottom: 16px;
+}
+.guide-top .portrait {
+  position: relative;
+  align-self: stretch;
+  min-height: 520px;
+  max-height: 738px;
+}
+.portrait figure {
+  position: absolute;
+  inset: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--cream);
+  isolation: isolate;
+}
+.portrait figure:after {
+  content: "";
+  position: absolute;
+  inset: 55% 0 0;
+  background: linear-gradient(180deg, transparent, rgba(15, 16, 20, 0.85));
+}
+.portrait figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 26%;
+}
+.portrait figcaption {
+  position: absolute;
+  left: 6%;
+  bottom: 5.5%;
+  z-index: 1;
+  color: var(--white);
+}
+.portrait figcaption p {
+  color: var(--white);
+  font-size: 14px;
+}
+.profile-name {
+  font-size: clamp(18px, 1.57vw, 26px);
+  display: flex;
+  align-items: center;
+  letter-spacing: -0.025em;
+  gap: 8px;
+  font-weight: 710;
+}
+.profile-name:hover {
+  color: var(--yellow);
+}
+.profile-name svg {
+  width: 17px;
+}
+.switch {
+  position: absolute;
+  display: flex;
+  gap: 8px;
+  right: 6%;
+  bottom: 5.5%;
+  align-items: center;
+}
+.switch button {
+  width: 58px;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  padding: 3px;
+}
+.switch button[aria-pressed="true"] {
+  border-color: var(--yellow);
+}
+.switch button:hover {
+  border-color: var(--white);
+}
+.switch img {
+  object-fit: cover;
+  width: 100%;
+  aspect-ratio: 1;
+  height: auto;
+  object-position: center 20%;
+  border-radius: 50%;
+}
+.shortcuts {
+  margin-top: clamp(34px, 3.4vw, 58px);
+  max-width: 540px;
+}
+.shortcuts h2 {
+  font-size: clamp(20px, 1.65vw, 27px);
+  letter-spacing: -0.04em;
+  margin-bottom: 12px;
+}
+.shortcuts summary {
+  padding: 14px 0;
+  font-weight: 570;
+  font-size: 16px;
+}
+.shortcuts .ic {
+  color: var(--red-text);
+}
+.guide-top .shortcuts details p {
+  font-size: 15px;
+  margin: 0;
+  padding-block: 0 7px;
+}
+.answers {
+  display: flex;
+  align-items: center;
+  gap: 0 23px;
+  flex-wrap: wrap;
+  padding-bottom: 12px;
+}
+.answers .link {
+  color: var(--red-text);
+  font-size: 14px;
+}
+.guide .care {
+  padding-block: 78px;
+}
+.guide .doctors {
+  background: var(--deep);
+  color: var(--white);
+}
+.guide .doctors p {
+  color: var(--inverse);
+}
+.guide .doctors .label,
+.guide .doctors .link:hover,
+.guide .doctors .link .ic {
+  color: var(--yellow);
+}
+.guide .back-image {
+  order: -1;
+}
+.guide .back-top {
+  background: var(--white);
+}
+.guide .notes {
+  background: var(--deep);
+  color: var(--white);
+}
+.guide .notes p {
+  color: var(--inverse);
+}
+.guide .notes .label,
+.guide .notes .link,
+.guide .notes li:before {
+  color: var(--yellow);
+}
+@media (min-width: 840px) and (max-width: 1080px) {
+  .guide-top .rail {
+    gap: 6%;
+  }
+  .guide-top .message h1 {
+    font-size: 5.32vw;
+  }
+  .switch {
+    right: 4%;
+    gap: 4px;
+  }
+  .switch button {
+    width: 46px;
+  }
+  .guide-top .message {
+    padding-block: 0;
+  }
+  .guide-top .portrait {
+    max-height: 620px;
+  }
+  .guide-top .message .action {
+    font-size: 14px;
+  }
+}
+@media (max-width: 839px) {
+  .guide-top {
+    padding: 26px 0 48px;
+  }
+  .guide-top .rail {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+  .guide-top .portrait {
+    height: clamp(254px, 57vw, 400px);
+    min-height: 0;
+  }
+  .portrait figure img {
+    object-position: 50% 23%;
+  }
+  .portrait .palmer {
+    object-position: 50% 19%;
+  }
+  .guide-top .message {
+    padding: 0;
+  }
+  .guide-top .message h1 {
+    font-size: clamp(44px, 7.5vw, 60px);
+    max-width: 580px;
+  }
+  .guide-top .message p {
+    max-width: 620px;
+  }
+  .shortcuts {
+    max-width: none;
+  }
+  .guide .care {
+    padding-block: 56px;
+  }
+  .guide .back-image {
+    order: 2;
+  }
+}
+@media (max-width: 550px) {
+  .guide-top {
+    padding: 14px 0 42px;
+  }
+  .guide-top .rail {
+    gap: 27px;
+  }
+  .guide-top .portrait {
+    height: clamp(232px, 68vw, 350px);
+  }
+  .portrait figure img {
+    object-position: center 19%;
+  }
+  .portrait figcaption {
+    left: 5%;
+    bottom: 6%;
+  }
+  .portrait figcaption p {
+    font-size: 12px;
+  }
+  .portrait .profile-name {
+    font-size: 17px;
+    gap: 4px;
+  }
+  .switch {
+    gap: 2px;
+    right: 4%;
+    bottom: 5.4%;
+  }
+  .switch button {
+    width: 49px;
+  }
+  .guide-top .label {
+    display: none;
+  }
+  .guide-top .message h1 {
+    font-size: clamp(36px, 9.03vw, 50px);
+  }
+  .guide-top .message p {
+    margin-top: 14px;
+  }
+  .guide-top .message .actions {
+    margin-top: 19px;
+  }
+  .shortcuts {
+    margin-top: 32px;
+  }
+  .shortcuts summary {
+    font-size: 15px;
+  }
+  .guide .care {
+    padding-block: 45px;
+  }
+}
+@media (max-width: 370px) {
+  .portrait .profile-name {
+    font-size: 15px;
+  }
+  .switch button {
+    width: 44px;
+  }
+  .portrait figcaption p {
+    font-size: 11px;
+  }
+  .guide-top .message h1 {
+    font-size: 8.9vw;
+  }
+  .guide-top .message p {
+    font-size: 14px;
+  }
+}
+.guide .portrait figure:before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: var(--grad);
+  z-index: 3;
+}
+@media (max-width: 650px) {
+  .guide .portrait figcaption {
+    bottom: 8%;
+  }
+  .switch {
+    bottom: 7.4%;
+  }
+}
