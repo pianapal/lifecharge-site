@@ -50,7 +50,7 @@
  "jobTitle": "Doctor of Chiropractic",
  "honorificPrefix": "Dr.",
  "image": "https://lifechargechiropractic.com/assets/photos/dr-at-desk.webp",
- "url": "https://lifechargechiropractic.com/about/",
+ "url": "https://lifechargechiropractic.com/about/#palmer-piana",
  "worksFor": { "@id": "https://lifechargechiropractic.com/#chiropractor" },
  "alumniOf": {
  "@type": "EducationalOrganization",
@@ -97,7 +97,7 @@
  "honorificPrefix": "Dr.",
  "honorificSuffix": "DC",
  "image": "https://lifechargechiropractic.com/assets/photos/staff-pierce.webp",
- "url": "https://lifechargechiropractic.com/about/",
+ "url": "https://lifechargechiropractic.com/about/#pierce-piana",
  "worksFor": { "@id": "https://lifechargechiropractic.com/#chiropractor" },
  "alumniOf": {
  "@type": "EducationalOrganization",
@@ -127,7 +127,19 @@
 </script>
 
 <style>
+/* Open a direct profile link without scrolling through unrelated photos. */
+html:has(#pierce-piana:target) { scroll-behavior: auto; }
 #palmer-piana, #pierce-piana { scroll-margin-top: 120px; }
+#pierce-piana .request-doctor { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; color: var(--red-text); text-underline-offset: 4px; }
+@media (max-width: 1024px) {
+ #palmer-piana, #pierce-piana { scroll-margin-top: 90px; }
+ .olivia-grid .olivia-photo { max-width: 480px; margin-inline: auto; }
+ #pierce-piana .olivia-photo { width: min(100%, 300px); margin-inline: auto; aspect-ratio: 1; }
+ #pierce-piana .olivia-photo img { object-position: center 20%; }
+}
+@media (max-height: 700px) and (max-width: 1024px) {
+ #pierce-piana .olivia-photo { width: min(100%, 215px); }
+}
 .about-hero-grid { display: grid; grid-template-columns: 1fr 1fr; min-height: 560px; background: var(--deep); overflow: hidden; }
 .about-hero-left { padding: 80px 56px; display: flex; flex-direction: column; justify-content: center; }
 .about-hero-right { position: relative; overflow: hidden; }
@@ -249,7 +261,7 @@
  </div>
  </div>
  <div class="about-hero-right">
- <img src="../assets/photos/dr-at-desk.webp" alt="Dr. Palmer Piana, founder of Life Charge Chiropractic in Gallatin TN" width="1800" height="1012" decoding="async">
+ <img src="../assets/photos/dr-at-desk.webp" srcset="../assets/photos/dr-at-desk-480w.webp 480w, ../assets/photos/dr-at-desk-800w.webp 800w, ../assets/photos/dr-at-desk-1200w.webp 1200w, ../assets/photos/dr-at-desk.webp 1800w" sizes="(max-width: 1024px) 100vw, 50vw" fetchpriority="high" alt="Dr. Palmer Piana, founder of Life Charge Chiropractic in Gallatin TN" width="1800" height="1012" decoding="async">
  </div>
 </div>
 
@@ -358,22 +370,22 @@
 <!-- DR. PIERCE -->
 <div class="olivia-section sw" style="background:var(--cream);">
  <div class="inner">
- <div class="olivia-grid">
+ <div class="olivia-grid" id="pierce-piana">
  <div>
  <div class="olivia-photo">
- <img src="../assets/photos/staff-pierce.webp" alt="Dr. Pierce Piana, DC, chiropractor at Life Charge Chiropractic in Gallatin, TN" width="900" height="1200" loading="lazy" decoding="async">
+ <img src="../assets/photos/staff-pierce.webp" srcset="../assets/photos/staff-pierce-360w.webp 360w, ../assets/photos/staff-pierce-480w.webp 480w, ../assets/photos/staff-pierce-680w.webp 680w, ../assets/photos/staff-pierce.webp 900w" sizes="(max-width: 1024px) 300px, 340px" alt="Dr. Pierce Piana, DC, chiropractor at Life Charge Chiropractic in Gallatin, TN" width="900" height="1200" loading="lazy" fetchpriority="high" decoding="async">
  </div>
  </div>
  <div>
  <div class="eyebrow">Now Seeing Patients</div>
- <h2 class="h2" id="pierce-piana">Dr. Pierce Piana, DC</h2>
+ <h2 class="h2">Dr. Pierce Piana, DC</h2>
  <div style="font-size:14px;font-weight:500;color:var(--charcoal);margin-bottom:20px;">Doctor of Chiropractic · Palmer College of Chiropractic</div>
- <p class="body-text" style="margin-bottom:16px;">Dr. Pierce joined Life Charge Chiropractic after practicing in Hendersonville, where he adjusted patients across a wide range of ages, complaints, and body types. That volume of reps shaped how he works. He finds the pattern quickly, he is direct about what he is seeing, and he is comfortable with the case that has already been through a few other offices without an answer.</p>
- <p class="body-text" style="margin-bottom:16px;">Dr. Pierce is Dr. Palmer's brother. Both are graduates of Palmer College of Chiropractic in Davenport, Iowa, the founding college of the profession, and both are brothers of Pi Kappa Chi, the professional chiropractic fraternity. Both are rugby players and athletes, which is a real advantage when the patient on the table is an athlete too. Same upbringing, same training, and the same conviction that specific care beats generic care every time.</p>
- <p class="body-text" style="margin-bottom:16px;">Adding a second doctor changes what the office can do for you. More new patient availability, more same-week appointments, and shorter waits when something flares up and you need to be seen now. It also means two sets of eyes on the harder cases, because the brothers review findings together when a case calls for it.</p>
- <p class="body-text">The approach does not change from one doctor to the other. Same exam process, same use of digital X-rays and thermal imaging when the findings call for it, and the same report before any care begins. You will know what was found and what the plan is, whichever doctor you see.</p>
- <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap;">
+ <p class="body-text" style="margin-bottom:16px;">Dr. Pierce cared for children, adults and athletes in Hendersonville before joining his brother at Life Charge Chiropractic in Gallatin. If you’ve seen other providers, you can walk him through what you’ve already tried and what changed. He’ll review your findings with you and explain your options.</p>
+ <p class="body-text" style="margin-bottom:16px;">Both brothers graduated from Palmer College of Chiropractic in Davenport, Iowa, and are members of Pi Kappa Chi, the professional chiropractic fraternity. They’ve also played rugby, so they know how it feels to sit out a game you’ve trained for.</p>
+ <p class="body-text">Dr. Pierce and Dr. Palmer use the same exam process. When a second perspective would help, they review the findings together. Your doctor will explain what the exam showed and answer your questions before you decide on care.</p>
+ <div style="margin-top:24px;display:flex;gap:12px 20px;align-items:center;flex-wrap:wrap;">
  <a class="btn-primary" href="/new-patient-offer/">Schedule First Visit</a>
+ <a class="request-doctor" href="tel:+16152199912" aria-label="Call to ask for Dr. Pierce at (615) 219-9912">Call to ask for Dr. Pierce</a>
  </div>
  </div>
  </div>
@@ -406,7 +418,7 @@
  <div class="olivia-grid">
  <div>
  <div class="olivia-photo">
- <img src="../assets/photos/staff-olivia.webp" alt="Olivia Piana, owner of LiveWell Thermography" width="1800" height="1200" loading="lazy" decoding="async">
+ <img src="../assets/photos/staff-olivia.webp" srcset="../assets/photos/staff-olivia-640w.webp 640w, ../assets/photos/staff-olivia.webp 1800w" sizes="(max-width: 1024px) min(100vw, 480px), 340px" alt="Olivia Piana, owner of LiveWell Thermography" width="1800" height="1200" loading="lazy" decoding="async">
  </div>
  </div>
  <div>

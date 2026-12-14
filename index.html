@@ -8,8 +8,8 @@
 <meta name="facebook-domain-verification" content="7sicp9g8hqzom0h51x2uuhl06g9z49" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#ffffff">
-<title>Gallatin Chiropractor | Life Charge Chiropractic</title>
-<meta name="description" content="Gallatin chiropractor serving Hendersonville and Sumner County. Focused exams, digital X-rays, thermal imaging, and clear care plans. Book your first visit.">
+<title>Chiropractor in Gallatin, TN | Life Charge Chiropractic</title>
+<meta name="description" content="Meet Dr. Palmer Piana and Dr. Pierce Piana at Life Charge Chiropractic in Gallatin, TN. Explore care for back pain, sciatica and headaches. Book a first visit.">
 <meta name="keywords" content="chiropractor Gallatin TN, chiropractor Hendersonville TN, chiropractic care Sumner County, Dr. Palmer Piana, Dr. Pierce Piana, thermal imaging chiropractor, sciatica relief Gallatin, neck pain Hendersonville, back pain chiropractor, prenatal chiropractor, pediatric chiropractor, auto accident chiropractor">
 <meta name="author" content="Life Charge Chiropractic">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -47,7 +47,7 @@
 <link rel="manifest" href="site.webmanifest">
 
 <!-- Performance hints -->
-<link rel="preload" as="image" href="assets/photos/palmer-adjusting-hands-on.webp" imagesrcset="assets/photos/palmer-adjusting-hands-on-480w.webp 480w, assets/photos/palmer-adjusting-hands-on-800w.webp 800w, assets/photos/palmer-adjusting-hands-on.webp 1200w" imagesizes="(max-width: 1024px) 100vw, 50vw" fetchpriority="high">
+<link rel="preload" as="image" href="assets/photos/palmer-adjusting-hands-on.webp" imagesrcset="assets/photos/palmer-adjusting-hands-on-480w.webp 480w, assets/photos/palmer-adjusting-hands-on-800w.webp 800w, assets/photos/palmer-adjusting-hands-on.webp 1200w" imagesizes="(max-width: 1024px) 100vw, 1200px" fetchpriority="high">
 <!-- Self-hosted fonts: preload so they start fetching with the HTML, not after CSS parses. -->
 <link rel="preload" as="font" type="font/woff2" href="/fonts/Montserrat-Latin-Variable.woff2" crossorigin>
 <!-- LocalBusiness / Chiropractor schema -->
@@ -99,7 +99,8 @@
  "jobTitle": "Doctor of Chiropractic",
  "alumniOf": { "@type": "EducationalOrganization", "name": "Palmer College of Chiropractic" },
  "knowsLanguage": ["English", "Spanish"],
- "url": "https://lifechargechiropractic.com/about/"
+ "image": "https://lifechargechiropractic.com/assets/photos/dr-adjusting-02.webp",
+ "url": "https://lifechargechiropractic.com/about/#palmer-piana"
  },
  "employee": [
  { "@id": "https://lifechargechiropractic.com/about/#palmer-piana" },
@@ -110,7 +111,8 @@
  "honorificSuffix": "DC",
  "jobTitle": "Doctor of Chiropractic",
  "alumniOf": { "@type": "EducationalOrganization", "name": "Palmer College of Chiropractic" },
- "url": "https://lifechargechiropractic.com/about/"
+ "image": "https://lifechargechiropractic.com/assets/photos/staff-pierce.webp",
+ "url": "https://lifechargechiropractic.com/about/#pierce-piana"
  }
  ],
  "slogan": "Better care starts with a clearer picture.",
@@ -163,7 +165,6 @@
 <style>
  @font-face { font-family: 'Lora'; src: url('/fonts/Lora-Latin-Italic.woff2') format('woff2'); font-weight: 400 600; font-style: italic; font-display: swap; }
  @font-face { font-family: 'Montserrat'; src: url('/fonts/Montserrat-Latin-Variable.woff2') format('woff2-variations'); font-weight: 100 900; font-style: normal; font-display: optional; }
- @font-face { font-family: 'Montserrat'; src: url('/fonts/Montserrat-Latin-Italic.woff2') format('woff2-variations'); font-weight: 100 900; font-style: italic; font-display: swap; }
  @font-face { font-family: 'Montserrat Fallback'; src: local('Arial'); font-weight: 100 600; size-adjust: 109.52%; ascent-override: 88.39%; descent-override: 22.92%; line-gap-override: 0%; }
  @font-face { font-family: 'Montserrat Fallback'; src: local('Arial Bold'); font-weight: 601 900; size-adjust: 112.51%; ascent-override: 86.04%; descent-override: 22.31%; line-gap-override: 0%; }
 
@@ -214,26 +215,45 @@
 
  /* ─── HERO ─── */
  .hero { min-height: 700px; display: grid; grid-template-columns: 1fr 1fr; background: var(--deep); overflow: hidden; }
- .hero-left { padding: 90px 56px 80px; display: flex; flex-direction: column; justify-content: center; position: relative; z-index: 2; }
+ .hero-left { padding: 54px clamp(32px, 3.9vw, 64px) 48px; display: flex; flex-direction: column; justify-content: center; position: relative; z-index: 2; }
  .hero-eyebrow { font-size: 10px; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase; color: var(--yellow); margin-bottom: 20px; display: flex; align-items: center; gap: 8px; }
  .hero-eyebrow::before { content: ''; width: 18px; height: 2px; background: var(--yellow); display: block; }
- .hero h1 { font-size: clamp(38px, 4.5vw, 64px); font-weight: 900; line-height: 1.08; letter-spacing: -0.03em; color: var(--white); margin-bottom: 20px; }
- .hero-sub { font-size: 16px; font-weight: 400; color: rgba(255,255,255,0.70); line-height: 1.72; max-width: 440px; margin-bottom: 36px; }
- .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 40px; }
+ .hero h1 { font-size: clamp(37px, 3.55vw, 60px); font-weight: 800; line-height: 1.08; letter-spacing: -0.03em; color: var(--white); margin-bottom: 20px; }
+ .hero-sub { font-size: 16px; font-weight: 400; color: rgba(255,255,255,0.82); line-height: 1.6; max-width: 520px; margin-bottom: 22px; text-wrap: pretty; }
+ .hero-doctors { display: flex; align-items: center; gap: clamp(24px, 3.2vw, 54px); margin-bottom: 18px; }
+ .hero-doctor { display: inline-flex; gap: 12px; align-items: center; color: var(--white); text-decoration: none; line-height: 1.32; font-size: 16px; font-weight: 750; }
+ .hero-doctor .profile-link { display: block; font-size: 13px; font-weight: 550; color: rgba(255,255,255,0.84); }
+ .hero-doctor .portrait { flex: none; width: 62px; height: 62px; overflow: hidden; border-radius: 50%; border: 2px solid var(--sand); }
+ .hero-doctor img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 18%; transform: scale(1.35); transform-origin: center 24%; }
+ .hero-doctor .profile-link span, .hero-doctor:hover, .hero-doctor:focus-visible { color: var(--yellow); }
+ .hero-doctor:is(:hover,:focus-visible) .portrait { border-color: var(--yellow); }
+ .hero-doctor:focus-visible { border-radius: 4px; }
+ .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 26px; }
+ @media (min-width: 1025px) and (max-width: 1240px) {
+  .hero-actions { gap: 10px; }
+  .hero-actions a { padding-inline: 15px; font-size: 11px; }
+ }
+ @media (min-width: 1025px) and (max-height: 800px) {
+  .hero-left { padding-block: 32px; }
+  .hero h1 { font-size: min(3.55vw, 46px); margin-bottom: 16px; }
+  .hero-eyebrow { margin-bottom: 14px; }
+ }
  /* Award seal: TCA Rising Chiropractor of the Year */
- .award-seal { display: inline-flex; align-items: center; gap: 13px; padding: 11px 20px 11px 15px; margin-bottom: 30px; border-radius: 999px; text-decoration: none; background: linear-gradient(100deg, rgba(255,204,41,0.16) 0%, rgba(255,204,41,0.05) 100%); border: 1px solid rgba(255,204,41,0.42); box-shadow: 0 6px 22px rgba(255,204,41,0.10); transition: border-color 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease; align-self: flex-start; }
+ .award-seal { display: inline-flex; align-items: center; gap: 13px; padding: 11px 20px 11px 15px; margin-bottom: 22px; border-radius: 999px; text-decoration: none; background: linear-gradient(100deg, rgba(255,204,41,0.16) 0%, rgba(255,204,41,0.05) 100%); border: 1px solid rgba(255,204,41,0.42); box-shadow: 0 6px 22px rgba(255,204,41,0.10); transition: border-color 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease; align-self: flex-start; }
  .award-seal:hover { border-color: rgba(255,204,41,0.8); box-shadow: 0 10px 30px rgba(255,204,41,0.20); transform: translateY(-1px); }
  .award-seal svg { width: 30px; height: 30px; flex-shrink: 0; color: var(--yellow); }
  .award-seal-year { font-size: 9px; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255,204,41,0.75); margin-bottom: 2px; }
  .award-seal-title { font-size: 13.5px; font-weight: 800; color: #fff; line-height: 1.2; letter-spacing: -0.005em; }
- .award-seal-org { font-size: 10.5px; font-weight: 500; color: rgba(255,255,255,0.5); margin-top: 2px; }
+ .award-seal-org { font-size: 10.5px; font-weight: 500; color: rgba(255,255,255,0.76); margin-top: 2px; }
  @media (max-width: 600px) {
   .award-seal { padding: 10px 16px 10px 12px; gap: 10px; margin-bottom: 24px; }
   .award-seal svg { width: 26px; height: 26px; }
   .award-seal-title { font-size: 12.5px; }
  }
  .hero-badges { display: flex; flex-direction: column; gap: 8px; }
- .hero-badge { display: flex; align-items: center; gap: 8px; font-size: 12px; color: rgba(255,255,255,0.55); }
+ .hero-badge { display: flex; width: fit-content; align-items: center; gap: 8px; font-size: 12px; color: rgba(255,255,255,0.74); }
+ a.hero-badge { text-decoration: underline; text-underline-offset: 3px; }
+ a.hero-badge:hover { color: var(--yellow); }
  .hero-badge-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--grad); flex-shrink: 0; }
  .hero-right { position: relative; overflow: hidden; }
  .hero-right img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block; }
@@ -286,7 +306,7 @@
  .r-text { font-family: var(--serif); font-size: 14px; font-style: italic; color: var(--deep); line-height: 1.7; }
  .r-author { font-size: 12px; font-weight: 700; color: var(--charcoal); margin-top: auto; }
  .reviews-link { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--red-text); text-decoration: none; margin-top: 28px; }
- .legal-note { font-size: 12px; color: var(--charcoal); line-height: 1.6; font-style: italic; margin-top: 18px; }
+ .legal-note { font-size: 12px; color: var(--charcoal); line-height: 1.6; margin-top: 18px; }
 
  /* ─── PROBLEM SECTION ─── */
  .problem { background: var(--deep); }
@@ -307,6 +327,9 @@
  .aud-num { font-size: 32px; font-weight: 900; background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; line-height: 1; margin-bottom: 14px; }
  .aud-title { font-size: 15px; font-weight: 800; color: var(--deep); margin-bottom: 8px; line-height: 1.25; }
  .aud-body { font-size: 13px; color: var(--charcoal); line-height: 1.65; margin-bottom: 14px; }
+ .pain-links { display: grid; grid-template-columns: auto auto; gap: 2px 10px; }
+ .pain-links a { padding: 8px 0; min-height: 32px; }
+ .aud-link:hover, .blog-link:hover { text-decoration: underline; text-underline-offset: 3px; }
  .aud-link { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--red-text); text-decoration: none; }
 
  /* ─── CONDITIONS (click-to-expand, matches UC symptoms style) ─── */
@@ -407,7 +430,7 @@
  .therm-label { position: absolute; bottom: 0; left: 0; right: 0; padding: 24px 14px 12px; background: linear-gradient(to top, rgba(0,0,0,0.82), transparent); font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.85); }
  .therm-label span { display: block; font-size: 9px; color: var(--yellow); font-weight: 600; letter-spacing: 0.06em; margin-bottom: 2px; }
  .therm-cta { margin-top: 32px; display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
- .therm-note { font-size: 12px; color: rgba(255,255,255,0.72); font-style: italic; }
+ .therm-note { font-size: 12px; color: rgba(255,255,255,0.72); }
 
  /* ─── FIRST VISIT PROCESS ─── */
  .first-visit { background: var(--white); }
@@ -430,7 +453,12 @@
  /* ─── DOCTOR ─── */
  .doctor { background: var(--deep); }
  .doctor-grid { display: grid; grid-template-columns: 400px 1fr; gap: 72px; align-items: start; }
- .dr-photo { border-radius: 12px; overflow: hidden; position: relative; }
+ .dr-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+ .dr-photo { display: block; border-radius: 12px; overflow: hidden; text-decoration: none; background: rgba(255,255,255,.08); }
+ .dr-photo span { display: block; padding: 13px 4px; text-align: center; font-size: 13px; font-weight: 700; color: var(--white); }
+ .dr-photo:hover span, .dr-photo:focus-visible span { color: var(--yellow); }
+ .dr-photo:focus-visible { outline-color: var(--yellow); }
+ @media (max-width:1024px) { .doctor-images { width: min(100%, 540px); margin-inline: auto; } }
  .dr-photo img { width: 100%; height: auto; aspect-ratio: 3/4; display: block; object-fit: cover; object-position: center top; }
  .dr-family { border-radius: 10px; overflow: hidden; margin-top: 12px; }
  .dr-family img { width: 100%; height: auto; aspect-ratio: 16/9; display: block; object-fit: cover; object-position: center 30%; }
@@ -442,7 +470,7 @@
  .dr-meta-item { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 14px 16px; }
  .dr-meta-label { font-size: 9px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255,255,255,0.72); margin-bottom: 4px; }
  .dr-meta-val { font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.75); }
- .dr-family-cap { font-size: 11px; color: rgba(255,255,255,0.72); font-style: italic; margin-top: 8px; text-align: center; }
+ .dr-family-cap { line-height: 1.5; font-size: 12px; color: rgba(255,255,255,0.72); margin-top: 8px; text-align: center; }
 
  /* ─── PHILOSOPHY ─── */
  .philosophy { background: var(--cream); }
@@ -487,6 +515,7 @@
  .contact-block { background: var(--deep); }
  .contact-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 48px; }
  .cb-title { font-size: 10px; font-weight: 800; letter-spacing: 0.25em; text-transform: uppercase; color: var(--yellow); margin-bottom: 18px; }
+ .cb-directions { display: inline-block; color: var(--yellow); padding-block: 7px; font-weight: 700; text-underline-offset: 4px; }
  .cb-addr { font-size: 15px; color: rgba(255,255,255,0.70); line-height: 1.7; margin-bottom: 10px; }
  .cb-phone { font-size: 24px; font-weight: 900; color: white; letter-spacing: -0.01em; margin-bottom: 18px; }
  .hours-list { display: flex; flex-direction: column; gap: 9px; }
@@ -513,6 +542,7 @@
 
 
  /* ─── MOBILE RESPONSIVE ─── */
+ .mobile-call { display: none; }
  .nav-toggle { display: none; background: transparent; border: 0; cursor: pointer; padding: 8px; margin-left: auto; }
  .nav-toggle span { display: block; width: 24px; height: 2px; background: var(--deep); margin: 5px 0; transition: transform 0.25s, opacity 0.2s; border-radius: 2px; }
  .nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
@@ -521,7 +551,8 @@
 
  @media (max-width: 1024px) {
  .nav-contact-strip { display: none; }
- .nav-toggle { display: block; }
+ .mobile-call { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; gap: 6px; margin-left: auto; margin-right: 14px; text-decoration: none; color: var(--deep); font-size: 13px; font-weight: 700; }
+ .nav-toggle { display: block; margin-left: 0; min-width: 44px; min-height: 44px; }
  .nav-links {
  position: fixed; top: 60px; left: 0; right: 0;
  background: white;
@@ -609,7 +640,13 @@
  }
  @media (max-width: 480px) {
  body { font-size: 14px; }
- .hero-left { padding: 40px 20px 28px; }
+ .hero-left { padding: 32px 20px 24px; }
+ .hero-doctors { gap: 12px; justify-content: space-between; max-width: 378px; margin-bottom: 16px; }
+ .hero-doctor { font-size: 14px; gap: 9px; }
+ .hero-doctor .portrait { width: 51px; height: 51px; }
+ .hero-doctor .profile-link { font-size: 12px; }
+ .hero-left .hero-sub, .hero-left .award-seal { margin-bottom: 19px; }
+ .hero-left .hero-actions { margin-bottom: 0; }
  .hero h1 { font-size: clamp(30px, 9vw, 40px); margin-bottom: 16px; }
  .hero-sub { line-height: 1.6; }
  .hero-actions { flex-direction: column; align-items: stretch; }
@@ -619,6 +656,20 @@
  }
 
  
+ @media (max-width: 363px) {
+  .hero-left { padding: 24px 16px; }
+  .hero-eyebrow { margin-bottom: 14px; }
+  .hero-doctor { font-size: 13px; gap: 7px; }
+  .hero-doctor .portrait { width: 44px; height: 44px; }
+  .hero-doctor .profile-link { font-size: 11px; }
+  .hero-left .hero-sub { font-size: 14px; line-height: 1.5; }
+  .hero-left .hero-actions a { padding-inline: 9px; }
+  .mobile-call { margin-right: 5px; }
+ }
+ @media (max-width: 319px) {
+  .hero-doctor { flex-direction: column; align-items: flex-start; }
+  .mobile-call { font-size: 0; gap: 0; }
+ }
   /* ─── BIGGER MOBILE LOGO ─── */
   @media (max-width: 1024px) {
     .nav-inner { height: 70px !important; padding: 0 18px !important; }
@@ -708,7 +759,6 @@ footer .f-links a:hover, footer .f-links a:focus-visible { color: var(--white); 
   .award-seal:hover, .therm-card:hover img { transform: none; }
 }
 
-.hero h1 { font-weight: 800; }
 .hero-review-chip { background: rgba(45,45,47,0.82); border-color: rgba(255,255,255,0.24); }
 
 /* Keep the full menu clear of the logo on small laptops. */
@@ -741,6 +791,10 @@ footer .f-links a:hover, footer .f-links a:focus-visible { color: var(--white); 
  </div>
  <div class="nav-inner">
  <a href="./" class="nav-logo" aria-label="Life Charge Chiropractic. Home"><img src="assets/logo-horizontal-nav.webp" alt="Life Charge Chiropractic" width="320" height="79" decoding="async"></a>
+ <a class="mobile-call" href="tel:+16152199912" aria-label="Call Life Charge Chiropractic at (615) 219-9912">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M5 3h3l2 5-2.5 2a17 17 0 0 0 6.5 6.5l2-2.5 5 2v3a2 2 0 0 1-2 2C11 21 3 13 3 5a2 2 0 0 1 2-2Z"/></svg>
+  Call
+ </a>
  <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation" data-open-label="Open menu" data-close-label="Close menu"><span></span><span></span><span></span></button><div class="nav-links" id="primary-navigation">
  <a href="what-to-expect/">First Visit</a>
  <a href="conditions/">Conditions</a>
@@ -760,8 +814,18 @@ footer .f-links a:hover, footer .f-links a:focus-visible { color: var(--white); 
  <div class="hero-left">
  <div class="hero-eyebrow">Gallatin &amp; Hendersonville, TN</div>
  <h1>Gallatin Chiropractor for Back Pain, Sciatica &amp; Headaches</h1>
- <p class="hero-sub">Life Charge Chiropractic is a family-owned chiropractic clinic in Gallatin, serving Hendersonville and Sumner County. Dr. Palmer Piana and Dr. Pierce Piana evaluate back pain, neck pain, headaches, and movement concerns, then explain care options based on your examination.</p>
- <a class="award-seal" href="about/" aria-label="Dr. Palmer Piana, 2026 Rising Chiropractor of the Year, Tennessee Chiropractic Association">
+ <div class="hero-doctors">
+  <a class="hero-doctor" href="about/#palmer-piana" aria-label="Meet Dr. Palmer Piana, DC">
+   <span class="portrait"><img src="assets/photos/dr-adjusting-02-160w.webp" width="160" height="200" alt="" decoding="async"></span>
+   <span>Dr. Palmer <span class="profile-link">Piana, DC <span aria-hidden="true">↗</span></span></span>
+  </a>
+  <a class="hero-doctor" href="about/#pierce-piana" aria-label="Meet Dr. Pierce Piana, DC">
+   <span class="portrait"><img src="assets/photos/staff-pierce-160w.webp" width="160" height="213" alt="" decoding="async"></span>
+   <span>Dr. Pierce <span class="profile-link">Piana, DC <span aria-hidden="true">↗</span></span></span>
+  </a>
+ </div>
+ <p class="hero-sub">We’re brothers caring for families across Sumner County. We’ll listen, check how you move and explain what we find.</p>
+ <a class="award-seal" href="about/#palmer-piana" aria-label="Dr. Palmer Piana, 2026 Rising Chiropractor of the Year, Tennessee Chiropractic Association">
  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
  <path d="M8.6 3.4C6 4.6 4.2 7.1 4.2 10.1c0 2.2 1 4.2 2.6 5.5"/>
  <path d="M15.4 3.4c2.6 1.2 4.4 3.7 4.4 6.7 0 2.2-1 4.2-2.6 5.5"/>
@@ -771,7 +835,7 @@ footer .f-links a:hover, footer .f-links a:focus-visible { color: var(--white); 
  <path d="M9.4 15.2 8.2 21l3.8-2 3.8 2-1.2-5.8"/>
  </svg>
  <span>
- <span class="award-seal-year" style="display:block;">2026 Award</span>
+ <span class="award-seal-year" style="display:block;">Dr. Palmer Piana · 2026</span>
  <span class="award-seal-title" style="display:block;">Rising Chiropractor of the Year</span>
  <span class="award-seal-org" style="display:block;">Tennessee Chiropractic Association</span>
  </span>
@@ -783,11 +847,11 @@ footer .f-links a:hover, footer .f-links a:focus-visible { color: var(--white); 
  <div class="hero-badges">
  <div class="hero-badge"><div class="hero-badge-dot"></div>Digital X-rays when clinically appropriate</div>
  <div class="hero-badge"><div class="hero-badge-dot"></div>Advanced thermal imaging</div>
- <div class="hero-badge"><div class="hero-badge-dot"></div>Reviews from local patients</div>
+ <a class="hero-badge" href="reviews/"><span class="hero-badge-dot"></span>Reviews from local patients</a>
  </div>
  </div>
  <div class="hero-right">
- <img src="assets/photos/palmer-adjusting-hands-on.webp" width="1200" height="750" alt="Dr. Palmer Piana providing hands-on chiropractic care" fetchpriority="high" decoding="async" srcset="assets/photos/palmer-adjusting-hands-on-480w.webp 480w, assets/photos/palmer-adjusting-hands-on-800w.webp 800w, assets/photos/palmer-adjusting-hands-on.webp 1200w" sizes="(max-width: 1024px) 100vw, 50vw">
+ <img src="assets/photos/palmer-adjusting-hands-on.webp" width="1200" height="750" alt="Dr. Palmer Piana providing hands-on chiropractic care" fetchpriority="high" decoding="async" srcset="assets/photos/palmer-adjusting-hands-on-480w.webp 480w, assets/photos/palmer-adjusting-hands-on-800w.webp 800w, assets/photos/palmer-adjusting-hands-on.webp 1200w" sizes="(max-width: 1024px) 100vw, 1200px">
  <div class="hero-review-chip">
  <div class="chip-stars">★★★★★</div>
  <div class="chip-quote">"Best decision I have made. I felt heard, understood, and clear on the plan."</div>
@@ -798,8 +862,8 @@ footer .f-links a:hover, footer .f-links a:focus-visible { color: var(--white); 
 
 <!-- TRUST BAR -->
 <div class="trust-bar">
- <div class="trust-item"><div class="trust-dot"></div>Palmer College Graduate</div>
- <div class="trust-item"><div class="trust-dot"></div>Board-Certified Thermologist</div>
+ <div class="trust-item"><div class="trust-dot"></div>Palmer College Graduates</div>
+ <div class="trust-item"><div class="trust-dot"></div>Dr. Palmer · Board-Certified Thermologist</div>
  <div class="trust-item"><div class="trust-dot"></div>Digital X-Ray &amp; Thermal Imaging</div>
  <div class="trust-item"><div class="trust-dot"></div>Local · Family-Owned in Gallatin, TN</div>
  <div class="trust-item"><div class="trust-dot"></div>Same-Week New Patient Appointments</div>
@@ -810,13 +874,13 @@ footer .f-links a:hover, footer .f-links a:focus-visible { color: var(--white); 
  <div class="inner">
  <div class="eyebrow">How We Work</div>
  <h2 class="section-h2">Whole-system care, step by step.</h2>
- <p class="section-p process-intro">Better care starts with a clearer picture. On your first visit we work through three assessments, none of it generic, so the plan is built around what is actually happening in your body.</p>
+ <p class="section-p process-intro">Better care starts with a clearer picture. Your first visit includes a conversation and a focused exam. We use thermal imaging and digital X-rays when clinically appropriate.</p>
 
  <div class="process-step">
  <div class="process-step-img"><img src="assets/photos/dr-adjusting-instrument.webp" width="1200" height="750" alt="Postural and spinal exam at Life Charge Chiropractic" loading="lazy" decoding="async" srcset="assets/photos/dr-adjusting-instrument-480w.webp 480w, assets/photos/dr-adjusting-instrument-800w.webp 800w, assets/photos/dr-adjusting-instrument.webp 1200w" sizes="(max-width: 980px) 100vw, 45vw"></div>
  <div class="process-step-text">
 <h3 class="process-step-title">Postural &amp; spinal exam</h3>
- <p class="process-step-body">A hands-on, palpatory exam to feel for joint restriction, tension patterns, and where the structure is compensating. Combined with a posture check that shows how everything is working together when you stand and move.</p>
+ <p class="process-step-body">We’ll check your posture and watch how you move. A hands-on exam helps us identify areas of tenderness or restricted movement.</p>
  </div>
  </div>
 
@@ -832,7 +896,7 @@ footer .f-links a:hover, footer .f-links a:focus-visible { color: var(--white); 
  <div class="process-step-img"><img src="assets/photos/xray-office.webp" width="1200" height="916" alt="Digital X-ray suite at Life Charge Chiropractic" loading="lazy" decoding="async" srcset="assets/photos/xray-office-480w.webp 480w, assets/photos/xray-office-800w.webp 800w, assets/photos/xray-office.webp 1200w" sizes="(max-width: 980px) 100vw, 45vw"></div>
  <div class="process-step-text">
 <h3 class="process-step-title">Digital X-rays</h3>
- <p class="process-step-body">When the picture is incomplete, our digital X-ray system finds curves, degeneration, or disc-space issues you cannot see any other way. We only use X-rays when clinically appropriate, so the plan is built on what is actually there.</p>
+ <p class="process-step-body">If your doctor recommends X-rays, we’ll explain why, review the images with you and discuss how the findings affect your options.</p>
  </div>
  </div>
 
@@ -907,7 +971,12 @@ footer .f-links a:hover, footer .f-links a:focus-visible { color: var(--white); 
  <div class="aud-num">01</div>
  <div class="aud-title">For pain that keeps coming back</div>
  <div class="aud-body">Neck pain, back pain, headaches, and sciatica need more than a quick guess. Start with a focused exam and a clear explanation.</div>
- <a href="neck-pain/" class="aud-link">Pain care →</a>
+ <div class="pain-links">
+  <a href="neck-pain/" class="aud-link">Neck pain</a>
+  <a href="low-back-pain/" class="aud-link">Back pain</a>
+  <a href="headaches-and-migraines/" class="aud-link">Headaches</a>
+  <a href="sciatica/" class="aud-link">Sciatica</a>
+ </div>
  </div>
  <div class="audience-card">
  <div class="aud-num">02</div>
@@ -1048,22 +1117,31 @@ footer .f-links a:hover, footer .f-links a:focus-visible { color: var(--white); 
 <div class="doctor section-wrap">
  <div class="inner">
  <div class="doctor-grid">
- <div>
- <div class="dr-photo"><img src="assets/photos/dr-headshot.webp" width="1800" height="1349" alt="Dr. Palmer Piana" style="object-position:center top;" loading="lazy" decoding="async" srcset="assets/photos/dr-headshot-480w.webp 480w, assets/photos/dr-headshot-800w.webp 800w, assets/photos/dr-headshot.webp 1800w" sizes="(max-width: 1024px) calc(100vw - 40px), 43vw"></div>
- <div class="dr-family"><img src="assets/photos/dr-family.webp" width="1800" height="1199" alt="Dr. Palmer and Olivia with their twin babies" loading="lazy" decoding="async" srcset="assets/photos/dr-family-480w.webp 480w, assets/photos/dr-family-800w.webp 800w, assets/photos/dr-family.webp 1800w" sizes="(max-width: 1024px) calc(100vw - 40px), 43vw"></div>
- <div class="dr-family-cap">Dr. Palmer with his wife Olivia and their twin babies, a real local family invested in this community.</div>
+ <div class="doctor-images">
+ <div class="dr-photos">
+  <a class="dr-photo" href="about/#palmer-piana">
+   <img src="assets/photos/dr-adjusting-02-480w.webp" width="480" height="601" alt="" loading="lazy" decoding="async">
+   <span>Dr. Palmer Piana</span>
+  </a>
+  <a class="dr-photo" href="about/#pierce-piana">
+   <img src="assets/photos/staff-pierce-480w.webp" width="480" height="640" alt="" loading="lazy" decoding="async">
+   <span>Dr. Pierce Piana</span>
+  </a>
+ </div>
+ <div class="dr-family"><img src="assets/photos/dr-family.webp" width="1800" height="1199" alt="Dr. Palmer and Olivia with their twin babies" loading="lazy" decoding="async" srcset="assets/photos/dr-family-480w.webp 480w, assets/photos/dr-family-800w.webp 800w, assets/photos/dr-family.webp 1800w" sizes="(max-width: 580px) calc(100vw - 40px), (max-width: 1024px) 540px, 400px"></div>
+ <div class="dr-family-cap">Dr. Palmer with his wife, Olivia, and their twins.</div>
  </div>
  <div class="dr-content">
  <div class="eyebrow eyebrow-yellow">Meet the Doctors</div>
- <div class="dr-name">Dr. Palmer &amp; Dr. Pierce Piana</div>
+ <h2 class="dr-name">Dr. Palmer &amp; Dr. Pierce Piana</h2>
  <div class="dr-title">Brothers · Palmer College of Chiropractic Graduates · Doctors of Chiropractic</div>
  <p class="dr-bio">Dr. Palmer founded Life Charge Chiropractic to give Gallatin and Hendersonville families a more complete, personal experience. He now practices alongside his brother, Dr. Pierce, who joined the office after practicing in Hendersonville.</p>
  <p class="dr-bio">Both doctors use the same examination process, explain findings in plain language, and build care around what the exam and imaging actually show. When a case calls for another perspective, the brothers review the findings together.</p>
- <p class="dr-bio">Dr. Palmer is a Board-Certified Thermologist, Blair Upper Cervical certified, and fluent in English and Spanish. Dr. Pierce brings experience caring for patients across a wide range of ages, complaints, and body types.</p>
+ <p class="dr-bio">Dr. Pierce has cared for children, adults and athletes in both Hendersonville and Gallatin. Dr. Palmer is a Board-Certified Thermologist with certification in Blair Upper Cervical care. He sees patients in English and Spanish.</p>
  <div class="dr-meta">
  <div class="dr-meta-item"><div class="dr-meta-label">Education</div><div class="dr-meta-val">Both Palmer College Graduates</div></div>
  <div class="dr-meta-item"><div class="dr-meta-label">Team</div><div class="dr-meta-val">Two Doctors, One Shared Process</div></div>
- <div class="dr-meta-item"><div class="dr-meta-label">Specialty</div><div class="dr-meta-val">Thermology &amp; Blair Upper Cervical</div></div>
+ <div class="dr-meta-item"><div class="dr-meta-label">Dr. Palmer’s training</div><div class="dr-meta-val">Thermology &amp; Blair Upper Cervical</div></div>
  <div class="dr-meta-item"><div class="dr-meta-label">Spanish Care</div><div class="dr-meta-val">Available with Dr. Palmer</div></div>
  </div>
  <div style="display:flex;gap:12px;flex-wrap:wrap;">
@@ -1120,19 +1198,19 @@ footer .f-links a:hover, footer .f-links a:focus-visible { color: var(--white); 
  <div class="blog-num">01</div>
  <div class="blog-title">Thermal Imaging Explained: What the Colors on Your Scan Actually Mean</div>
  <div class="blog-body">A closer look at surface temperature patterns, scan colors, and how thermal imaging is used in the office.</div>
- <a href="blog/thermal-imaging-colors-scan-explained/" class="blog-link">Read more →</a>
+ <a href="blog/thermal-imaging-colors-scan-explained/" class="blog-link">Read the thermal imaging guide →</a>
  </div>
  <div class="blog-card">
  <div class="blog-num">02</div>
  <div class="blog-title">The “I Slept Wrong” Neck Pain Problem</div>
  <div class="blog-body">Why neck pain can show up after sleep, what to consider about your pillow and daily habits, and when to get evaluated.</div>
- <a href="blog/i-slept-wrong-neck-pain/" class="blog-link">Read more →</a>
+ <a href="blog/i-slept-wrong-neck-pain/" class="blog-link">Read about morning neck pain →</a>
  </div>
  <div class="blog-card">
  <div class="blog-num">03</div>
  <div class="blog-title">Dr. Palmer Piana: 2026 Rising Chiropractor of the Year</div>
  <div class="blog-body">Read about Dr. Palmer's recognition from the Tennessee Chiropractic Association and his work in the Gallatin community.</div>
- <a href="blog/dr-palmer-piana-2026-rising-chiropractor-of-the-year/" class="blog-link">Read more →</a>
+ <a href="blog/dr-palmer-piana-2026-rising-chiropractor-of-the-year/" class="blog-link">Read about Dr. Palmer’s award →</a>
  </div>
  </div>
  <div style="margin-top:28px;"><a href="blog/" class="reviews-link">Browse the Blog →</a></div>
@@ -1161,7 +1239,7 @@ footer .f-links a:hover, footer .f-links a:focus-visible { color: var(--white); 
  <div class="contact-grid">
  <div>
  <div class="cb-title">Find Us</div>
- <div class="cb-addr">1921 Nashville Pike<br>Suite 500<br>Gallatin, TN 37066</div>
+ <div class="cb-addr">1921 Nashville Pike<br>Suite 500<br>Gallatin, TN 37066<br><a href="https://www.google.com/maps/place/Life+Charge+Chiropractic/@36.347073,-86.5214646,17z/data=!3m1!4b1!4m6!3m5!1s0x88646f0fb1ecabdb:0x22b87c16ba55e6b6!8m2!3d36.3470687!4d-86.5188897!16s%2Fg%2F11l6twd78h?entry=ttu" class="cb-directions">Get directions →</a></div>
  <a href="tel:+16152199912" class="cb-phone" style="display:block;text-decoration:none;">(615) 219-9912</a>
  <a href="/new-patient-offer/" class="btn-primary">Schedule First Visit</a>
  </div>
