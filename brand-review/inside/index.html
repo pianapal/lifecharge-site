@@ -75,6 +75,42 @@
       </style></noscript
     >
     <script defer src="../static/clinic.js"></script>
+  <style>
+/* Separate entry points for crash consultations and ongoing care. */
+.collision, .wellness-note, #doctors, #our-story { scroll-margin-top: 125px; }
+.collision { background:var(--white); color:var(--deep); border-bottom:1px solid var(--sand); padding:22px 48px; }
+.collision-inner { display:flex; align-items:center; gap:22px; max-width:1200px; margin:auto; }
+.collision-icon { flex:none; color:var(--red-text); }
+.collision-copy h2, .wellness-note h2 { font-size:clamp(18px,1.6vw,23px); font-weight:800; line-height:1.24; letter-spacing:-.025em; color:var(--deep); margin:0; }
+.collision-copy a, .wellness-note a { display:inline-block; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:4px; font-size:14px; line-height:1.55; color:var(--red-text); font-weight:650; padding:6px 0; }
+.collision-copy a:hover, .wellness-note a:hover { text-decoration-thickness:2px; }
+.collision-cta { margin-left:auto; padding:13px 22px; background:var(--deep); color:var(--white); border-radius:6px; font-size:14px; font-weight:700; text-align:center; text-decoration:none; line-height:1.45; }
+.collision-cta:hover, .collision-cta:focus-visible { color:var(--yellow); }
+.wellness-note { position:relative; padding:3px 0 0 26px; text-align:left; }
+.wellness-note::before { position:absolute; content:""; top:0; bottom:0; left:0; width:4px; border-radius:2px; background:var(--grad); }
+.wellness-note p { margin:10px 0 5px; color:var(--charcoal); font-size:15px; line-height:1.65; }
+.wellness-note > div { display:flex; gap:0 22px; flex-wrap:wrap; }
+.wellness-note > div a:first-child { font-weight:800; }
+.wellness-note > div a+a { color:var(--deep); }
+@media(max-width:820px) {
+ .collision { padding:22px 20px; }
+ .collision-inner { gap:16px; }
+ .collision-cta { padding-inline:16px; }
+ .wellness-note { padding-left:19px; }
+}
+@media(max-width:670px) {
+ .collision-inner { display:grid; grid-template-columns:32px minmax(0,1fr); gap:9px 13px; align-items:start; }
+ .collision-icon { width:32px; height:32px; }
+ .collision-cta { grid-column:1/-1; margin:0; justify-self:stretch; }
+ .collision-copy a { font-size:13px; }
+ .wellness-note > div a { display:inline-flex; align-items:center; min-height:44px; gap:5px; }
+}
+      .collision-inner { max-width:1280px; }
+      .care .wellness-note { margin:42px auto 0; max-width:100%; }
+      .care .wellness-note p { max-width:80ch; }
+      .care .wellness-note h2 { max-width:none; }
+      .collision .collision-copy a, .care .wellness-note a { text-decoration:underline; text-underline-offset:4px; }
+    </style>
   </head>
   <body class="inside home">
     <a class="jump" href="#main">Skip to content</a>
@@ -378,6 +414,18 @@
           </div>
         </div>
       </section>
+<section class="collision" id="car-accident" aria-labelledby="collision-title">
+ <div class="collision-inner">
+  <svg class="collision-icon" aria-hidden="true" viewBox="0 0 36 36" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M5 16 8.6 8.7A3 3 0 0 1 11.3 7h13.4a3 3 0 0 1 2.7 1.7L31 16m-26 0h26m-26 0-1.5 3v7a1.5 1.5 0 0 0 1.5 1.5h26a1.5 1.5 0 0 0 1.5-1.5v-7L31 16M7 27.5v2.2m22-2.2v2.2M7.5 21l4 .7m17-0.7-4 .7M5 15l-2-2m28 2 2-2"/>
+  </svg>
+  <div class="collision-copy">
+   <h2 id="collision-title">Been in a car accident?</h2>
+   <a href="/auto-accident/">Car accident chiropractic care in Gallatin <span aria-hidden="true">→</span></a>
+  </div>
+  <a class="collision-cta" href="/auto-accident-consultation/">Request a free consultation</a>
+ </div>
+</section>
       <section class="care" id="care">
         <div class="rail">
           <div class="row-title">
@@ -575,6 +623,11 @@
                 <path d="M5 19 19 5M6 5h13v13" /></svg
             ></a>
           </div>
+<aside id="wellness" class="wellness-note" aria-labelledby="wellness-title">
+ <h2 id="wellness-title">Looking for wellness chiropractic?</h2>
+ <p>Already see a chiropractor and need a new place to call home? We offer ongoing wellness plans. At your first visit, tell us what’s worked for you. We’ll talk through your options, how often you’d like to come in and what it would cost.</p>
+ <div><a href="/new-patient-offer/">Schedule a first visit <span aria-hidden="true">→</span></a><a href="/family-chiropractor/#wellness">Explore wellness care</a></div>
+</aside>
         </div>
       </section>
       <section id="doctors" class="doctors pad">
@@ -583,10 +636,9 @@
             <div class="label">Your doctors</div>
             <h2>Meet the Piana Brothers</h2>
             <p>
-              Dr. Pierce and Dr. Palmer grew up in a chiropractic family. They’ve played rugby, graduated
-              from Palmer College of Chiropractic and now share an office on Nashville Pike.
+              Both of our parents are chiropractors. We grew up in their offices, and now we share one of our own on Nashville Pike in Gallatin. We’ll ask what hurts, what you miss doing and which hands-on options make sense for you.
             </p>
-            <a href="https://lifechargechiropractic.com/about/" class="link"
+            <a href="https://lifechargechiropractic.com/about/#our-story" class="link"
               >Our story<svg
                 class="ic i-arrow"
                 viewBox="0 0 24 24"
@@ -639,8 +691,7 @@
                 ></a>
               </h3>
               <p>
-                Dr. Pierce cared for children, adults and athletes in Hendersonville before joining his
-                brother in Gallatin. The two review findings together when a second opinion would help.
+                Dr. Pierce cared for kids, parents and athletes in Hendersonville before coming to Gallatin. He likes to hear what you’ve already tried, what helped and what you’d love to get back to doing.
               </p>
             </div>
           </article>
@@ -680,8 +731,7 @@
                 ></a>
               </h3>
               <p>
-                Dr. Palmer founded Life Charge. He’s a board-certified thermologist and sees patients in
-                English and Spanish.
+                Dr. Palmer founded Life Charge here in Gallatin. He’s a dad to twin boys and sees patients in English and Spanish. Ask him to walk you through your exam and he’ll show you what he sees, step by step.
               </p>
               <a href="https://lifechargechiropractic.com/es/" class="link"
                 >Atención en español<svg

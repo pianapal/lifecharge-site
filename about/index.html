@@ -107,7 +107,7 @@
  "hasCredential": [
  { "@type": "EducationalOccupationalCredential", "credentialCategory": "Doctor of Chiropractic", "recognizedBy": { "@type": "Organization", "name": "Palmer College of Chiropractic" } }
  ],
- "memberOf": { "@type": "Organization", "name": "Pi Kappa Chi" },
+
  "sibling": { "@id": "https://lifechargechiropractic.com/about/#palmer-piana" },
  "knowsAbout": ["Chiropractic adjustments", "Spinal mechanics", "Posture and movement", "Neck pain", "Low back pain", "Headaches", "Family chiropractic care"]
  },
@@ -128,11 +128,11 @@
 
 <style>
 /* Open a direct profile link without scrolling through unrelated photos. */
-html:has(#pierce-piana:target) { scroll-behavior: auto; }
-#palmer-piana, #pierce-piana { scroll-margin-top: 120px; }
+html:has(#pierce-piana:target, #our-story:target) { scroll-behavior: auto; }
+#palmer-piana, #pierce-piana, #our-story { scroll-margin-top: 120px; }
 #pierce-piana .request-doctor { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 700; color: var(--red-text); text-underline-offset: 4px; }
 @media (max-width: 1024px) {
- #palmer-piana, #pierce-piana { scroll-margin-top: 90px; }
+ #palmer-piana, #pierce-piana, #our-story { scroll-margin-top: 90px; }
  .olivia-grid .olivia-photo { max-width: 480px; margin-inline: auto; }
  #pierce-piana .olivia-photo { width: min(100%, 300px); margin-inline: auto; aspect-ratio: 1; }
  #pierce-piana .olivia-photo img { object-position: center 20%; }
@@ -245,7 +245,7 @@ html:has(#pierce-piana:target) { scroll-behavior: auto; }
  <div class="eyebrow eyebrow-y">Meet the Founder</div>
  <h1 style="font-size:clamp(36px,4vw,56px);font-weight:900;color:white;letter-spacing:-0.03em;line-height:1.08;margin:0 0 6px 0;font-family:'Montserrat',sans-serif;">Dr. Palmer<br>Piana</h1>
  <div style="font-size:14px;font-weight:500;color:rgba(255,255,255,0.72);margin-bottom:20px;">Doctor of Chiropractic · Corrective &amp; Whole-System Care · Board-Certified Thermologist</div>
- <p style="font-size:15px;color:rgba(255,255,255,0.72);line-height:1.75;max-width:460px;margin-bottom:18px;">Founder of Life Charge Chiropractic in Gallatin, TN. Raised in a chiropractic family, trained at Palmer College of Chiropractic in Davenport, Iowa, the founding college of the profession.</p>
+ <p style="font-size:15px;color:rgba(255,255,255,0.72);line-height:1.75;max-width:460px;margin-bottom:18px;">Dr. Palmer founded Life Charge Chiropractic in Gallatin. He sees patients in English and Spanish, from families looking for a regular chiropractor to people coming in after a car accident.</p>
  <p style="font-size:15px;color:rgba(255,255,255,0.72);line-height:1.75;max-width:460px;margin-bottom:0;">Dr. Palmer focuses on corrective, whole-system chiropractic care that addresses the structure, posture, and nervous system patterns driving the problem at its source. Specialty tools like Blair upper cervical analysis, digital X-rays, and thermal imaging are layered in when the findings call for them.</p>
  <div class="cred-pills">
  <div class="cred-pill" style="background:rgba(255,204,41,0.14);border-color:rgba(255,204,41,0.4);color:var(--yellow);">2026 TCA Rising Chiropractor of the Year</div>
@@ -266,11 +266,11 @@ html:has(#pierce-piana:target) { scroll-behavior: auto; }
 </div>
 
 <!-- THEME BANNER -->
-<div class="theme-banner">
+<div class="theme-banner" id="our-story">
  <div class="theme-banner-inner">
- <div class="eyebrow eyebrow-y" style="display:inline-block;">Our Background</div>
- <h2>Raised in chiropractic. Trained at the source.</h2>
- <p>Both of Dr. Palmer's parents are chiropractors. Some of his earliest memories are in their offices, watching patients come in hurting and leave with hope and a plan. Chiropractic was something he grew up living, long before it was something he studied. Today his practice carries that same belief forward: the body is built to heal, and our job is to help clear the way.</p>
+ <div class="eyebrow eyebrow-y" style="display:inline-block;">Our Story</div>
+ <h2>From Our Parents’ Offices to Nashville Pike</h2>
+ <p>Dr. Palmer and Dr. Pierce grew up with two chiropractors for parents. Some of Dr. Palmer’s earliest memories are of watching people walk into his parents’ offices in pain. Today the brothers share an office in Gallatin, where they start by asking what’s changed in your life and what you’d like to get back to.</p>
  </div>
 </div>
 
@@ -280,16 +280,16 @@ html:has(#pierce-piana:target) { scroll-behavior: auto; }
  <div class="two-col">
  <div>
  <div class="eyebrow">His Story</div>
- <h2 class="h2">A passion for tradition, innovation, and community.</h2>
- <p class="body-text" style="margin-bottom:16px;"><strong>Raised in chiropractic.</strong> Dr. Palmer grew up in a chiropractic family. Both of his parents were chiropractors, and some of his earliest memories were in their office, watching patients come in overwhelmed or in pain and leave with answers. He saw, lived, and respected the profession from a young age.</p>
- <p class="body-text" style="margin-bottom:16px;"><strong>Trained at the source.</strong> Dr. Palmer chose Palmer College of Chiropractic in Davenport, Iowa, the founding college of the chiropractic profession, because he wanted to study chiropractic at its roots. He graduated in 2022 with a Doctor of Chiropractic degree.</p>
- <p class="body-text" style="margin-bottom:16px;"><strong>Corrective, whole-system care.</strong> The core of Dr. Palmer's practice is corrective and holistic chiropractic care. The focus is on understanding why the body is adapting the way it is, then building a plan that addresses it at the source. He looks at posture, spinal structure, nervous system patterns, and how the whole system works together, then builds care around the findings. The goal is long-term correction and restoring the body's ability to function and heal.</p>
- <p class="body-text" style="margin-bottom:16px;"><strong>Specialty tools when the findings call for them.</strong> Dr. Palmer is also Blair Upper Cervical certified (through the Blair Upper Cervical Chiropractic Society) and a Board-Certified Thermologist. These are precision tools layered on top of corrective care when the exam shows they're needed. Blair work helps with cases where the upper cervical (atlas / axis) is involved. Thermal imaging serves as an additional objective tool for understanding how the body is functioning, used alongside standard diagnosis and medical testing. As a Thermologist, Dr. Palmer reads and writes thermography reports for doctors across the country.</p>
- <p class="body-text" style="margin-bottom:16px;"><strong>Bilingual care.</strong> Dr. Palmer is fluent in English and Spanish, allowing more families in Gallatin and Hendersonville to feel comfortable asking questions, understanding their care, and being heard clearly.</p>
+ <h2 class="h2">Meet Dr. Palmer</h2>
+ <p class="body-text" style="margin-bottom:16px;">Dr. Palmer likes to know what a better day would look like for you. For a parent with back pain, that might mean lifting a toddler into a car seat without bracing for it. For someone with neck pain, it could mean getting through a full day at a desk.</p>
+ <p class="body-text" style="margin-bottom:16px;"><strong>Training.</strong> Dr. Palmer earned his Doctor of Chiropractic degree at Palmer College of Chiropractic in Davenport, Iowa, in 2022.</p>
+ <p class="body-text" style="margin-bottom:16px;"><strong>At your visit.</strong> Dr. Palmer will ask you to show him which movements bother you. He’ll explain what he notices and how it relates to the things you do every day.</p>
+ <p class="body-text" style="margin-bottom:16px;"><strong>Additional training.</strong> Dr. Palmer is a Board-Certified Thermologist and is certified in the Blair Upper Cervical technique.</p>
+ <p class="body-text" style="margin-bottom:16px;"><strong>Bilingual care.</strong> You can talk through your full visit with Dr. Palmer in English or Spanish.</p>
  <p class="body-text" style="margin-bottom:16px;"><strong>Published author.</strong> Dr. Palmer wrote <a href="../the-wiggle-book/">The Day the Animals Found Their Wiggle</a>, a children's picture book about movement and the spine. It is the same philosophy he practices, told in rhyme for kids ages 3 to 8.</p>
  <p class="body-text" style="margin-bottom:16px;"><strong>Rising Chiropractor of the Year, 2026.</strong> Dr. Palmer was named the 2026 Rising Chiropractor of the Year by the Tennessee Chiropractic Association, a statewide recognition given to a chiropractor early in practice for clinical work and contribution to the profession. It is an award voted on by other chiropractors across Tennessee, which is the part that means the most.</p>
- <p class="body-text" style="margin-bottom:16px;"><strong>Athletes &amp; high performers.</strong> Rugby has been part of Dr. Palmer's life for years. He played on scholarship at Palmer College of Chiropractic, served as team captain, and currently sits on the board of the Palmer College Rugby Trust. He still plays for the Nashville team. That experience, including the demands of contact sport, the pressure to perform, and the discipline of recovery, shapes how he treats athletes and high performers in the office. He understands what it takes to compete, get hit, recover, and stay in the game, and he builds care plans that respect both the demands and the timelines patients are working with.</p>
- <p class="body-text" style="margin-bottom:28px;">Outside the office, Dr. Palmer has traveled extensively across Asia, Europe, and South America, and is raising his twin boys with his wife Olivia in Middle Tennessee. Life Charge is their family's long-term investment in this community.</p>
+ <p class="body-text" style="margin-bottom:16px;"><strong>Outside the office.</strong> Dr. Palmer played rugby on scholarship at Palmer College and captained the team. That experience shapes the questions he asks athletes about training and returning to play.</p>
+ <p class="body-text" style="margin-bottom:28px;">Dr. Palmer and his wife, Olivia, are raising their twin boys in Middle Tennessee.</p>
  <a class="btn-primary" href="/new-patient-offer/">Schedule First Visit</a>
  </div>
  <div class="col-photo" style="aspect-ratio:3/4;">
@@ -324,10 +324,10 @@ html:has(#pierce-piana:target) { scroll-behavior: auto; }
  <div class="two-col">
  <div>
  <div class="eyebrow" style="color:var(--yellow);">What He Believes</div>
- <h2 class="h2" style="color:white;">The body is built to heal. Always has been.</h2>
- <p style="font-size:15.5px;color:rgba(255,255,255,0.82);line-height:1.75;margin-bottom:16px;">Dr. Palmer was raised inside a profession built on a single, powerful idea: that the body has an innate capacity to function, adapt, and heal, and that our job is to help clear the way. He has watched it work in his own family's office for as long as he can remember.</p>
- <p style="font-size:15.5px;color:rgba(255,255,255,0.82);line-height:1.75;margin-bottom:16px;">That belief shapes every visit at Life Charge. Care is built around restoring function, supporting the nervous system, and giving the body the chance to do what it was already designed to do, from the inside out. Symptoms are signals, and the goal is to address what is driving them, so the body can run the way it was meant to.</p>
- <p style="font-size:15.5px;color:rgba(255,255,255,0.82);line-height:1.75;margin-bottom:24px;">Chiropractic is the family business, the profession he grew up in, the technique he studied at its source, and the way he believes care should look for his own family. He carries it with the seriousness it deserves.</p>
+ <h2 class="h2" style="color:white;">What Can You Do Between Visits?</h2>
+ <p style="font-size:15.5px;color:rgba(255,255,255,0.82);line-height:1.75;margin-bottom:16px;">Growing up in a chiropractic family, Dr. Palmer learned to ask what might help someone feel better without medication. In his office, that conversation often starts with how you move, sleep and spend your day.</p>
+ <p style="font-size:15.5px;color:rgba(255,255,255,0.82);line-height:1.75;margin-bottom:16px;">If your back starts aching every afternoon, he’ll ask what your morning looks like. How long is the drive? When do you first get up from your desk? Which movements feel better? Those details help him connect the exam to your day.</p>
+ <p style="font-size:15.5px;color:rgba(255,255,255,0.82);line-height:1.75;margin-bottom:24px;">You might leave with a movement to practice or a different way to set up your workday. If your exam points to a need for medical care, he’ll explain why and help you decide where to go next.</p>
  <a href="../our-philosophy/" style="display:inline-block;color:var(--yellow);font-weight:800;font-size:13px;letter-spacing:0.1em;text-transform:uppercase;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:2px;">Read Our Full Philosophy →</a>
  </div>
  <div class="col-photo">
@@ -377,12 +377,12 @@ html:has(#pierce-piana:target) { scroll-behavior: auto; }
  </div>
  </div>
  <div>
- <div class="eyebrow">Now Seeing Patients</div>
+ <div class="eyebrow">Meet Dr. Pierce</div>
  <h2 class="h2">Dr. Pierce Piana, DC</h2>
  <div style="font-size:14px;font-weight:500;color:var(--charcoal);margin-bottom:20px;">Doctor of Chiropractic · Palmer College of Chiropractic</div>
- <p class="body-text" style="margin-bottom:16px;">Dr. Pierce cared for children, adults and athletes in Hendersonville before joining his brother at Life Charge Chiropractic in Gallatin. If you’ve seen other providers, you can walk him through what you’ve already tried and what changed. He’ll review your findings with you and explain your options.</p>
- <p class="body-text" style="margin-bottom:16px;">Both brothers graduated from Palmer College of Chiropractic in Davenport, Iowa, and are members of Pi Kappa Chi, the professional chiropractic fraternity. They’ve also played rugby, so they know how it feels to sit out a game you’ve trained for.</p>
- <p class="body-text">Dr. Pierce and Dr. Palmer use the same exam process. When a second perspective would help, they review the findings together. Your doctor will explain what the exam showed and answer your questions before you decide on care.</p>
+ <p class="body-text" style="margin-bottom:16px;">Before coming to Gallatin, Dr. Pierce cared for children, adults and athletes in Hendersonville. He’s especially interested in the part of your story that can be hard to fit on an intake form.</p>
+ <p class="body-text" style="margin-bottom:16px;">Maybe your back feels fine until you’ve been in the car for half an hour. Maybe you’ve had adjustments before and know exactly what helped. Dr. Pierce wants to hear those details before he examines you.</p>
+ <p class="body-text">He’ll show you what he finds, talk through your options and make time for questions. If you’re looking for a new chiropractor for ongoing care, tell him what you liked about your previous visits and what you’d like to do differently.</p>
  <div style="margin-top:24px;display:flex;gap:12px 20px;align-items:center;flex-wrap:wrap;">
  <a class="btn-primary" href="/new-patient-offer/">Schedule First Visit</a>
  <a class="request-doctor" href="tel:+16152199912" aria-label="Call to ask for Dr. Pierce at (615) 219-9912">Call to ask for Dr. Pierce</a>

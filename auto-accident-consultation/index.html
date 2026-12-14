@@ -7,8 +7,8 @@
 <meta charset="UTF-8">
 <link rel="preload" as="font" type="font/woff2" href="/fonts/Montserrat-Latin-Variable.woff2" crossorigin>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Free Auto Accident Consultation | Gallatin TN</title>
-<meta name="description" content="Free chiropractic consultation after a car accident in Gallatin & Hendersonville, TN. Same-day evaluations. We accept auto insurance, MedPay & personal injury liens, most patients pay $0 out of pocket.">
+<title>Free Car Accident Consultation in Gallatin | Life Charge</title>
+<meta name="description" content="Request a free car accident consultation with Life Charge Chiropractic in Gallatin, TN. Tell us what happened, ask about MedPay and discuss your next steps.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#ffffff">
 <meta name="geo.region" content="US-TN">
@@ -17,14 +17,16 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Life Charge Chiropractic">
 <meta property="og:url" content="https://lifechargechiropractic.com/auto-accident-consultation/">
-<meta property="og:title" content="Free Auto Accident Consultation | Gallatin TN">
-<meta property="og:description" content="Free chiropractic consultation after a car accident in Gallatin & Hendersonville, TN. Same-day evaluations. Most patients pay $0 out of pocket.">
+<meta property="og:title" content="Free Car Accident Consultation in Gallatin | Life Charge">
+<meta property="og:description" content="Request a free car accident consultation with Life Charge Chiropractic in Gallatin, TN. Tell us what happened, ask about MedPay and discuss your next steps.">
 <meta property="og:image" content="https://lifechargechiropractic.com/assets/photos/dr-adjusting-01.webp">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png">
 <link rel="icon" type="image/x-icon" href="../favicon.ico">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="manifest" href="../site.webmanifest">
+<link rel="preload" as="image" href="../assets/photos/dr-adjusting-01-800w.webp" media="(max-width: 900px)" fetchpriority="high">
+<link rel="preload" as="image" href="../assets/photos/dr-adjusting-01.webp" media="(min-width: 901px)" fetchpriority="high">
 <link rel="stylesheet" href="../shared.css?v=20261212d">
 
 <style>
@@ -38,16 +40,17 @@
 }
 .lcl-topbar img { height:42px; width:auto; }
 .lcl-topbar .lcl-phone {
-  background:var(--red); color:#fff !important;
+  background:var(--red-text); color:#fff !important;
   padding:10px 18px; border-radius:999px;
   font-weight:800; text-decoration:none; font-size:15px;
 }
 @media (max-width:540px){ .lcl-topbar .lcl-phone-text { display:none; } }
 
 .lcl-hero {
+  --consult-photo:url('../assets/photos/dr-adjusting-01.webp');
   background:
     linear-gradient(135deg,rgba(45,45,47,0.82) 0%,rgba(45,45,47,0.55) 100%),
-    url('../assets/photos/dr-adjusting-01.webp') center/cover no-repeat;
+    var(--consult-photo) center/cover no-repeat;
   color:#fff; padding:56px 22px; position:relative;
 }
 .lcl-hero::before{
@@ -64,7 +67,7 @@
   font-size:clamp(28px,3.6vw,42px); font-weight:800; line-height:1.15;
   letter-spacing:-0.01em;
 }
-.lcl-hero p { color:rgba(255,255,255,0.92); font-size:17px; line-height:1.6; margin:0 0 20px 0; }
+.lcl-hero-grid > div:first-child > p { color:rgba(255,255,255,0.92); font-size:17px; line-height:1.6; margin:0 0 20px 0; }
 .lcl-hero .pill {
   display:inline-block; background:rgba(255,204,41,0.18);
   color:var(--yellow); padding:6px 14px; border-radius:999px;
@@ -104,13 +107,13 @@
   transition:border-color .15s, box-shadow .15s;
 }
 .lcl-form-card input:focus, .lcl-form-card textarea:focus {
-  outline:none; border-color:var(--red);
+  outline:none; border-color:var(--red-text);
   box-shadow:0 0 0 3px rgba(237,50,55,0.15);
 }
 .lcl-form-card textarea { min-height:80px; resize:vertical; }
 .lcl-form-card button {
   width:100%; margin-top:18px;
-  background:var(--red); color:#fff;
+  background:var(--red-text); color:#fff;
   font-family:inherit; font-weight:800; font-size:16px;
   padding:15px 20px; border:none; border-radius:999px;
   cursor:pointer; letter-spacing:0.3px;
@@ -119,8 +122,8 @@
 }
 .lcl-form-card button:hover { background:#C42329; transform:translateY(-1px); box-shadow:0 12px 28px rgba(237,50,55,0.36); }
 .lcl-form-card button:disabled { opacity:0.6; cursor:not-allowed; transform:none; }
-.lcl-form-fineprint {
-  font-size:12px; color:var(--charcoal); text-align:center;
+.lcl-form-card .lcl-form-fineprint {
+  font-size:13px; color:var(--charcoal); text-align:left;
   margin:10px 0 0 0; line-height:1.5;
 }
 .lcl-form-success, .lcl-form-error { display:none; padding:16px; border-radius:12px; margin-top:14px; font-size:15px; }
@@ -166,7 +169,7 @@
   content:""; position:absolute; top:0; left:0; width:5px; height:100%; background:var(--red);
 }
 .lcl-meta { display:flex; align-items:center; gap:10px; margin-bottom:10px; }
-.lcl-num { font-size:13px; font-weight:800; color:var(--red); letter-spacing:1.4px; }
+.lcl-num { font-size:13px; font-weight:800; color:var(--red-text); letter-spacing:1.4px; }
 .lcl-tag { font-size:11px; font-weight:800; letter-spacing:1.5px; text-transform:uppercase; color:var(--charcoal); }
 .lcl-card h3 { font-size:20px; font-weight:800; color:var(--deep); margin:0 0 6px; line-height:1.25; }
 .lcl-card p { font-size:14.5px; line-height:1.6; color:#3a3a3c; margin:0; }
@@ -201,7 +204,7 @@
 .lcl-faq summary::-webkit-details-marker { display:none; }
 .lcl-faq summary::after {
   content:"+"; position:absolute; right:0; top:-2px;
-  font-size:22px; font-weight:400; color:var(--red);
+  font-size:22px; font-weight:400; color:var(--red-text);
 }
 .lcl-faq details[open] summary::after { content:"−"; }
 .lcl-faq details p { margin-top:10px; color:#3a3a3c; }
@@ -213,7 +216,7 @@
 .lcl-cta h2 { color:#fff; margin:0 auto 10px; max-width:720px; font-size:clamp(22px,2.8vw,32px); font-weight:800; }
 .lcl-cta p { color:rgba(255,255,255,0.95); font-size:17px; max-width:600px; margin:0 auto 22px; }
 .lcl-cta a {
-  display:inline-block; background:#fff; color:var(--red);
+  display:inline-block; background:#fff; color:var(--red-text);
   padding:15px 30px; border-radius:999px;
   font-weight:800; text-decoration:none; font-size:16px;
   box-shadow:0 12px 28px rgba(0,0,0,0.18);
@@ -232,7 +235,7 @@
   text-decoration:none;
 }
 .lcl-mbar .call { background:var(--deep); color:#fff; }
-.lcl-mbar .book { background:var(--red); color:#fff; }
+.lcl-mbar .book { background:var(--red-text); color:#fff; }
 
 @media (max-width:880px){
   .lcl-hero-grid { grid-template-columns:1fr; gap:28px; }
@@ -243,53 +246,85 @@
   .lcl-mbar { display:flex; }
   body { padding-bottom:76px; }
 }
+nav.breadcrumb { position:static; z-index:auto; }
+#form { scroll-margin-top: 88px; }
+#form :is(input, textarea, button) { scroll-margin-block:100px; }
+@media(max-width:720px){
+ body:has(#form:target, #form:focus-within) .lcl-mbar { display:none; }
+ .lcl-form-card input, .lcl-form-card textarea { font-size:16px; padding:10px 12px; }
+ .lcl-form-card h2 { font-size:20px; line-height:1.2; }
+ .lcl-form-card label { margin-block:10px 5px; }
+ .lcl-form-card textarea { min-height:68px; }
+ .lcl-form-card button { margin-top:12px; padding-inline:12px; }
+ .lcl-form-card .lcl-sub { margin-bottom:10px; }
+}
+.lcl-alert { max-width: 900px; margin:0 auto; padding:20px 22px; color:var(--deep); font-size:14px; line-height:1.65; }
+.lcl-alert a { color:var(--red-text); font-weight:700; text-underline-offset:3px; }
+.lcl-form-card .lcl-sub { line-height:1.5; }
+@media(max-width:900px) { .lcl-hero { --consult-photo:url('../assets/photos/dr-adjusting-01-800w.webp'); } }
+@media(max-width:430px) {
+ .lcl-topbar { padding:12px 14px; gap:8px; }
+ .lcl-topbar img { max-width:min(40vw,155px); height:auto; }
+ .lcl-topbar .lcl-phone { font-size:13px; padding:10px 12px; white-space:nowrap; }
+ .lcl-hero { padding-block:32px; }
+ .lcl-form-card { padding:23px 18px; }
+ .lcl-hero h1 { font-size:clamp(29px,8vw,35px); }
+}
 </style>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "How soon should I see a chiropractor after a car accident?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "If you have pain, stiffness, or other concerns after a crash, arrange an evaluation promptly. Tell the clinician about the collision and when your symptoms began. We document our findings and explain the next steps based on your examination."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does auto insurance cover the visit?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "In most cases, yes. Tennessee auto insurance policies often include MedPay or bodily injury coverage that pays for chiropractic care after an accident. We work directly with your auto insurance and the at-fault driver’s insurance, and we can also accept personal injury liens when an attorney is involved."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is MedPay and do you accept it?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "MedPay (Medical Payments coverage) is an optional part of an auto insurance policy that pays for medical expenses after a crash, regardless of who was at fault. We accept MedPay, and in many cases it covers chiropractic care with no out-of-pocket cost."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "I don’t feel hurt, should I still get checked?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Symptoms can appear after the day of a crash. A focused examination helps document your symptoms and decide whether chiropractic care or another type of evaluation is appropriate."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do I need a referral or an attorney?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No referral required. If you are working with an attorney we coordinate documentation; if not, we can help you understand your insurance options before care begins."
-      }
-    }
-  ]
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What does the free consultation include?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It’s a conversation about the collision, your concerns and possible next steps. If an exam, imaging or treatment is recommended, we’ll explain the costs separately before you decide."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How soon should I get checked after a crash?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "If you have pain or other symptoms after a collision, get prompt medical attention to check for serious injuries. Once urgent concerns have been addressed, our doctors can assess whether chiropractic care makes sense for you."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I come in if I already went to the ER?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Bring your discharge instructions, any imaging reports and a list of changes you’ve noticed since that visit. We’ll review the information with you and explain whether further evaluation is needed."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does auto insurance cover chiropractic care?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "We accept MedPay and can work with auto insurers. Coverage depends on your policy, available benefits and the services you need. Bring your claim number or insurance information if you have it. We’ll discuss costs before you decide on care."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is MedPay and do you accept it?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "MedPay is medical payments coverage on an auto policy. It can help pay eligible medical expenses up to the policy limit. Life Charge accepts MedPay. Your insurer can confirm whether your policy includes it and how much is available."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do I need a referral or an attorney?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "You can contact our office directly. You do not need an attorney to request a consultation. If you have an attorney, we can coordinate records with your permission."
+   }
+  }
+ ]
 }
 </script>
 <script type="application/ld+json">
@@ -312,6 +347,18 @@
   ]
 }
 </script>
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"Service",
+ "@id":"https://lifechargechiropractic.com/auto-accident-consultation/#consultation",
+ "name":"Free Car Accident Consultation",
+ "provider":{"@id":"https://lifechargechiropractic.com/#chiropractor"},
+ "description":"An initial conversation about your car accident and possible next steps. Exams, imaging and treatment are separate.",
+ "areaServed":["Gallatin, TN","Hendersonville, TN","Sumner County, TN"],
+ "offers":{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://lifechargechiropractic.com/auto-accident-consultation/"}
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -330,13 +377,13 @@
   <div>
    <span class="pill">Gallatin &amp; Hendersonville, TN</span>
    <h1>Free consultation after your car accident.</h1>
-   <p>Same-day evaluations available. We document whiplash, neck pain, and headaches, work directly with your auto insurance and MedPay, and most patients pay $0 out of pocket.</p>
-   <a href="#form" style="display:inline-block;background:var(--red);color:#fff;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;box-shadow:0 8px 22px rgba(237,50,55,0.28);">Claim My Free Consultation</a>
+   <p>Tell us what happened and what’s bothering you. We’ll call to arrange your free consultation at Life Charge Chiropractic in Gallatin. If you need an exam, imaging or treatment, we’ll discuss those costs separately.</p>
+   <a href="#form" style="display:inline-block;background:var(--red-text);color:#fff;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;box-shadow:0 8px 22px rgba(237,50,55,0.28);">Claim My Free Consultation</a>
    <div class="lcl-trustline"><span class="stars">★★★★★</span> Reviews from local patients</div>
   </div>
   <div class="lcl-form-card" id="form">
    <h2>Claim your free consultation</h2>
-   <div class="lcl-sub">Takes under 60 seconds. We&rsquo;ll call to confirm.</div>
+   <div class="lcl-sub">We’ll call to confirm a time. For a medical emergency, call 911.</div>
 
    <form id="consultForm" novalidate>
     <label for="full_name">Full Name</label>
@@ -362,8 +409,8 @@
       <input type="text" id="hp-company" name="company" autocomplete="off" tabindex="-1">
     </div>
 
-    <button type="submit" id="submitBtn">Claim My Free Consultation</button>
-    <p class="lcl-form-fineprint">By submitting you agree to be contacted by Life Charge Chiropractic about your consultation. We do not share your info.</p>
+    <p id="consult-notice" class="lcl-form-fineprint">By submitting you agree to be contacted by Life Charge Chiropractic about your consultation. We do not share your info.</p>
+    <button type="submit" id="submitBtn" aria-describedby="consult-notice">Claim My Free Consultation</button>
    </form>
 
    <div class="lcl-form-success" id="formSuccess">
@@ -382,23 +429,22 @@
  Reviews from local patients · Treating drivers across Sumner County
 </div>
 
+<aside class="lcl-alert"><strong>When to get emergency help.</strong> After a crash, call 911 for a worsening headache that won’t go away, repeated vomiting, new weakness or numbness, confusion or trouble staying awake. <a href="https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html">See the CDC’s emergency warning signs</a>.</aside>
+
 <!-- WHAT WE LOOK FOR -->
 <section class="lcl-section lcl-section--dark">
  <div class="inner">
   <div class="lcl-head">
    <div>
-    <span class="eyebrow" style="display:inline-block;font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:12px;">Beyond the Standard Exam</span>
-    <h2 style="margin:0;font-size:clamp(22px,2.8vw,32px);font-weight:800;line-height:1.15;">What we look for that others may miss.</h2>
+    <span class="eyebrow" style="display:inline-block;font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:12px;">Your next steps</span>
+    <h2 style="margin:0;font-size:clamp(22px,2.8vw,32px);font-weight:800;line-height:1.15;">What Happens After You Reach Out?</h2>
    </div>
-   <p style="margin:0;font-size:16px;line-height:1.65;">After a car accident the ER usually rules out the worst-case emergencies and sends you home, and many providers stop at &ldquo;rest and ibuprofen.&rdquo; Real injuries hide in the gaps. These are the things we specifically test for that often go undetected.</p>
+   <p style="margin:0;font-size:16px;line-height:1.65;">Bring any discharge instructions, imaging reports or claim details you already have. You can request a consultation even if you don’t have those records yet.</p>
   </div>
   <div class="lcl-cards">
-   <div class="lcl-card"><div class="lcl-meta"><span class="lcl-num">01</span><span class="lcl-tag">Imaging</span></div><h3>Ligament instability</h3><p>Motion-study X-rays (flexion, extension, lateral bending) reveal damaged or stretched neck ligaments that standard static films miss. A leading cause of chronic post-accident pain.</p></div>
-   <div class="lcl-card"><div class="lcl-meta"><span class="lcl-num">02</span><span class="lcl-tag">Neuro</span></div><h3>Concussion screen (SWAY in-office)</h3><p>The validated SWAY balance and neurocognitive screen, performed in-office. Many post-accident concussions are missed because the ER never tested cognition, balance, or reaction time.</p></div>
-   <div class="lcl-card"><div class="lcl-meta"><span class="lcl-num">03</span><span class="lcl-tag">Imaging</span></div><h3>Disc &amp; spinal cord injuries</h3><p>When the exam suggests a disc herniation, nerve root involvement, or possible cord injury, we coordinate an MRI. These do not show on X-ray and change the right course of care.</p></div>
-   <div class="lcl-card"><div class="lcl-meta"><span class="lcl-num">04</span><span class="lcl-tag">Spine</span></div><h3>Upper cervical (C1/C2) involvement</h3><p>A common driver of post-accident headaches, dizziness, and brain fog. Rarely evaluated in detail at the ER, and missing it is a common reason patients stay symptomatic.</p></div>
-   <div class="lcl-card"><div class="lcl-meta"><span class="lcl-num">05</span><span class="lcl-tag">Spine</span></div><h3>Loss of cervical curve</h3><p>Even minor collisions can flatten or reverse the natural curve of the neck and accelerate degeneration over time. We measure curve angles on lateral imaging and track them.</p></div>
-   <div class="lcl-card"><div class="lcl-meta"><span class="lcl-num">06</span><span class="lcl-tag">Whiplash</span></div><h3>Whiplash-associated disorder grading</h3><p>Formal clinical classification of whiplash severity (WAD I–IV) that informs care plan length, activity restrictions, and prognosis. Often skipped without specific MVA training.</p></div>
+   <div class="lcl-card"><div class="lcl-meta"><span class="lcl-num">01</span><span class="lcl-tag">Your call</span></div><h3>Talk with our team</h3><p>Let us know when the accident happened and whether you’ve had medical attention. We’ll discuss scheduling at our Gallatin office.</p></div>
+   <div class="lcl-card"><div class="lcl-meta"><span class="lcl-num">02</span><span class="lcl-tag">Free consultation</span></div><h3>Tell us what changed</h3><p>Talk through symptoms, prior visits and your questions. If an examination or referral is the next step, we’ll explain why.</p></div>
+   <div class="lcl-card"><div class="lcl-meta"><span class="lcl-num">03</span><span class="lcl-tag">Your decision</span></div><h3>Review your options</h3><p>Ask about visit costs, MedPay and what your policy may cover. You decide whether to schedule any additional services.</p></div>
   </div>
  </div>
 </section>
@@ -406,16 +452,16 @@
 <!-- INSURANCE -->
 <section class="lcl-section">
  <div class="inner">
-  <span style="display:inline-block;font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--red);margin-bottom:12px;">Insurance &amp; Payment</span>
-  <h2 style="margin:0 0 14px;font-size:clamp(22px,2.8vw,32px);font-weight:800;color:var(--deep);">Most patients pay $0 out of pocket.</h2>
-  <p style="max-width:760px;margin:0;font-size:16px;line-height:1.65;color:#3a3a3c;">We bill your auto insurance directly, work with MedPay coverage, and accept personal injury liens when an attorney is involved. Costs and coverage are explained clearly before any care begins.</p>
+  <span style="display:inline-block;font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--red-text);margin-bottom:12px;">Insurance &amp; Payment</span>
+  <h2 style="margin:0 0 14px;font-size:clamp(22px,2.8vw,32px);font-weight:800;color:var(--deep);">What Will My Insurance Cover?</h2>
+  <p style="max-width:760px;margin:0;font-size:16px;line-height:1.65;color:#3a3a3c;">We accept MedPay and can work with auto insurers. Coverage depends on your policy, available benefits and the services you need. Bring your claim number or insurance information if you have it. We’ll discuss costs before you decide on care.</p>
   <ul class="lcl-checks">
    <li>Auto insurance billed directly</li>
-   <li>MedPay accepted, often $0 out of pocket</li>
+   <li>MedPay accepted</li>
    <li>Personal injury liens &amp; letters of protection</li>
    <li>No-fault and third-party claims handled</li>
    <li>Documentation suitable for attorneys</li>
-   <li>Digital X-rays create an objective baseline</li>
+   <li>Digital X-rays when clinically appropriate</li>
   </ul>
  </div>
 </section>
@@ -423,13 +469,13 @@
 <!-- DOCTOR -->
 <section class="lcl-section lcl-section--cream">
  <div class="inner" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%, 300px),1fr));gap:40px;align-items:center;">
-  <img src="../assets/photos/dr-adjusting-instrument.webp" alt="Dr. Palmer Piana, DC" style="width:100%;border-radius:20px;box-shadow:0 12px 32px rgba(0,0,0,0.10);" width="1200" height="750" decoding="async">
+  <img src="../assets/photos/dr-adjusting-instrument.webp" loading="lazy" srcset="../assets/photos/dr-adjusting-instrument-480w.webp 480w, ../assets/photos/dr-adjusting-instrument-800w.webp 800w, ../assets/photos/dr-adjusting-instrument.webp 1200w" sizes="(max-width: 760px) 90vw, 555px" alt="Dr. Palmer Piana, DC" style="width:100%;border-radius:20px;box-shadow:0 12px 32px rgba(0,0,0,0.10);" width="1200" height="750" decoding="async">
   <div>
-   <span style="display:inline-block;font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--red);margin-bottom:12px;">Meet Your Doctors</span>
+   <span style="display:inline-block;font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--red-text);margin-bottom:12px;">Meet Your Doctors</span>
    <h2 style="margin:0 0 14px;font-size:clamp(22px,2.8vw,32px);font-weight:800;color:var(--deep);">Dr. Palmer &amp; Dr. Pierce Piana</h2>
-   <p style="margin:0 0 12px;font-size:16px;line-height:1.65;color:#3a3a3c;">Both doctors are Palmer College of Chiropractic graduates. Your Life Charge doctor personally completes the accident history, full chiropractic exam, digital X-rays when clinically appropriate, and a documented care plan from day one.</p>
-   <p style="margin:0 0 18px;font-size:16px;line-height:1.65;color:#3a3a3c;">Spanish-language visits are available with Dr. Palmer. No referral required.</p>
-   <a href="#form" style="display:inline-block;background:var(--red);color:#fff;padding:13px 24px;border-radius:999px;font-weight:800;text-decoration:none;box-shadow:0 8px 22px rgba(237,50,55,0.28);">Claim My Free Consultation</a>
+   <p style="margin:0 0 12px;font-size:16px;line-height:1.65;color:#3a3a3c;">Dr. Palmer and Dr. Pierce Piana see patients after car accidents at 1921 Nashville Pike, Suite 500, Gallatin, TN 37066. Both are graduates of Palmer College of Chiropractic.</p>
+   <p style="margin:0 0 18px;font-size:16px;line-height:1.65;color:#3a3a3c;">Spanish-language visits are available with Dr. Palmer. <a style="color:var(--red-text);font-weight:700;" href="/auto-accident/">Learn about our car accident evaluations</a>.</p>
+   <a href="#form" style="display:inline-block;background:var(--red-text);color:#fff;padding:13px 24px;border-radius:999px;font-weight:800;text-decoration:none;box-shadow:0 8px 22px rgba(237,50,55,0.28);">Claim My Free Consultation</a>
   </div>
  </div>
 </section>
@@ -438,29 +484,33 @@
 <section class="lcl-section">
  <div class="inner">
   <div style="text-align:center;margin-bottom:28px;">
-   <span style="display:inline-block;font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--red);margin-bottom:12px;">Common Questions</span>
+   <span style="display:inline-block;font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--red-text);margin-bottom:12px;">Common Questions</span>
    <h2 style="margin:0;font-size:clamp(22px,2.8vw,32px);font-weight:800;color:var(--deep);">Auto accident chiropractic FAQ.</h2>
   </div>
   <div class="lcl-faq">
    <details open>
-    <summary>How soon should I see a chiropractor after a car accident?</summary>
-    <p>If you have pain, stiffness, or other concerns after a crash, arrange an evaluation promptly. Tell the clinician about the collision and when your symptoms began. We document our findings and explain the next steps based on your examination.</p>
+    <summary>What does the free consultation include?</summary>
+    <p>It’s a conversation about the collision, your concerns and possible next steps. If an exam, imaging or treatment is recommended, we’ll explain the costs separately before you decide.</p>
    </details>
    <details>
-    <summary>Does auto insurance cover the visit?</summary>
-    <p>In most cases, yes. Tennessee auto insurance policies often include MedPay or bodily injury coverage that pays for chiropractic care after an accident. We work directly with your auto insurance and the at-fault driver&rsquo;s insurance, and we can also accept personal injury liens when an attorney is involved.</p>
+    <summary>How soon should I get checked after a crash?</summary>
+    <p>If you have pain or other symptoms after a collision, get prompt medical attention to check for serious injuries. Once urgent concerns have been addressed, our doctors can assess whether chiropractic care makes sense for you.</p>
+   </details>
+   <details>
+    <summary>Can I come in if I already went to the ER?</summary>
+    <p>Yes. Bring your discharge instructions, any imaging reports and a list of changes you’ve noticed since that visit. We’ll review the information with you and explain whether further evaluation is needed.</p>
+   </details>
+   <details>
+    <summary>Does auto insurance cover chiropractic care?</summary>
+    <p>We accept MedPay and can work with auto insurers. Coverage depends on your policy, available benefits and the services you need. Bring your claim number or insurance information if you have it. We’ll discuss costs before you decide on care.</p>
    </details>
    <details>
     <summary>What is MedPay and do you accept it?</summary>
-    <p>MedPay (Medical Payments coverage) is an optional part of an auto insurance policy that pays for medical expenses after a crash, regardless of who was at fault. We accept MedPay, and in many cases it covers chiropractic care with no out-of-pocket cost.</p>
-   </details>
-   <details>
-    <summary>I don&rsquo;t feel hurt, should I still get checked?</summary>
-    <p>Symptoms can appear after the day of a crash. A focused examination helps document your symptoms and decide whether chiropractic care or another type of evaluation is appropriate.</p>
+    <p>MedPay is medical payments coverage on an auto policy. It can help pay eligible medical expenses up to the policy limit. Life Charge accepts MedPay. Your insurer can confirm whether your policy includes it and how much is available.</p>
    </details>
    <details>
     <summary>Do I need a referral or an attorney?</summary>
-    <p>No referral required. If you are working with an attorney we coordinate documentation; if not, we can help you understand your insurance options before care begins.</p>
+    <p>You can contact our office directly. You do not need an attorney to request a consultation. If you have an attorney, we can coordinate records with your permission.</p>
    </details>
   </div>
  </div>
@@ -468,8 +518,8 @@
 
 <!-- FINAL CTA -->
 <section class="lcl-cta">
- <h2>Don&rsquo;t wait. Get evaluated this week.</h2>
- <p>Same-day &amp; next-day appointments available in Gallatin, TN. Most patients pay nothing out of pocket.</p>
+ <h2>Talk With Our Team</h2>
+ <p>Request a free car accident consultation or call (615) 219-9912 to ask about available times.</p>
  <a href="#form">Claim My Free Consultation</a>
 </section>
 
